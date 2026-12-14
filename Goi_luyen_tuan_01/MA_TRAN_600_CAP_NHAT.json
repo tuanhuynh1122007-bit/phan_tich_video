@@ -1,0 +1,5522 @@
+[
+  {
+    "planned_id": "JP01-001",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Giá trị văn hóa trong bối cảnh",
+    "lead": "Minh Anh",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "primary_school_six_years"
+  },
+  {
+    "planned_id": "JP01-002",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Gia đình và cộng đồng",
+    "lead": "Minh Anh",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "diet_two_houses"
+  },
+  {
+    "planned_id": "JP01-003",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Giáo dục và học đường",
+    "lead": "Minh Anh",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "civil_adulthood_18_2022"
+  },
+  {
+    "planned_id": "JP01-004",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Thể chế và xã hội",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-005",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Tôn giáo và tính đa dạng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-006",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Giá trị văn hóa trong bối cảnh",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-007",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Gia đình và cộng đồng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-008",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Giáo dục và học đường",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-009",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Thể chế và xã hội",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-010",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Tôn giáo và tính đa dạng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-011",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Giá trị văn hóa trong bối cảnh",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-012",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Gia đình và cộng đồng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-013",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Giáo dục và học đường",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-014",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Thể chế và xã hội",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-015",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Tôn giáo và tính đa dạng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-016",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Giá trị văn hóa trong bối cảnh",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-017",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Gia đình và cộng đồng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-018",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Giáo dục và học đường",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-019",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Thể chế và xã hội",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-020",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Tôn giáo và tính đa dạng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-021",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Giá trị văn hóa trong bối cảnh",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-022",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Gia đình và cộng đồng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-023",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Giáo dục và học đường",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-024",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Thể chế và xã hội",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-025",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Tôn giáo và tính đa dạng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-026",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Giá trị văn hóa trong bối cảnh",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-027",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Gia đình và cộng đồng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-028",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Giáo dục và học đường",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-029",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Thể chế và xã hội",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-030",
+    "topic": "JP01",
+    "level": 1,
+    "subtopic": "Tôn giáo và tính đa dạng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-031",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Giá trị văn hóa trong bối cảnh",
+    "lead": "Minh Anh",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "constitution_three_principles"
+  },
+  {
+    "planned_id": "JP01-032",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Gia đình và cộng đồng",
+    "lead": "Minh Anh",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "adult_vs_alcohol_age"
+  },
+  {
+    "planned_id": "JP01-033",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Giáo dục và học đường",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-034",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Thể chế và xã hội",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-035",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Tôn giáo và tính đa dạng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-036",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Giá trị văn hóa trong bối cảnh",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-037",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Gia đình và cộng đồng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-038",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Giáo dục và học đường",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-039",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Thể chế và xã hội",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-040",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Tôn giáo và tính đa dạng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-041",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Giá trị văn hóa trong bối cảnh",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-042",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Gia đình và cộng đồng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-043",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Giáo dục và học đường",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-044",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Thể chế và xã hội",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-045",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Tôn giáo và tính đa dạng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-046",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Giá trị văn hóa trong bối cảnh",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-047",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Gia đình và cộng đồng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-048",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Giáo dục và học đường",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-049",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Thể chế và xã hội",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-050",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Tôn giáo và tính đa dạng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-051",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Giá trị văn hóa trong bối cảnh",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-052",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Gia đình và cộng đồng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-053",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Giáo dục và học đường",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-054",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Thể chế và xã hội",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-055",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Tôn giáo và tính đa dạng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-056",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Giá trị văn hóa trong bối cảnh",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-057",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Gia đình và cộng đồng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-058",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Giáo dục và học đường",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-059",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Thể chế và xã hội",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-060",
+    "topic": "JP01",
+    "level": 2,
+    "subtopic": "Tôn giáo và tính đa dạng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-061",
+    "topic": "JP01",
+    "level": 3,
+    "subtopic": "Giá trị văn hóa trong bối cảnh",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-062",
+    "topic": "JP01",
+    "level": 3,
+    "subtopic": "Gia đình và cộng đồng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-063",
+    "topic": "JP01",
+    "level": 3,
+    "subtopic": "Giáo dục và học đường",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-064",
+    "topic": "JP01",
+    "level": 3,
+    "subtopic": "Thể chế và xã hội",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-065",
+    "topic": "JP01",
+    "level": 3,
+    "subtopic": "Tôn giáo và tính đa dạng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-066",
+    "topic": "JP01",
+    "level": 3,
+    "subtopic": "Giá trị văn hóa trong bối cảnh",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-067",
+    "topic": "JP01",
+    "level": 3,
+    "subtopic": "Gia đình và cộng đồng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-068",
+    "topic": "JP01",
+    "level": 3,
+    "subtopic": "Giáo dục và học đường",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-069",
+    "topic": "JP01",
+    "level": 3,
+    "subtopic": "Thể chế và xã hội",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-070",
+    "topic": "JP01",
+    "level": 3,
+    "subtopic": "Tôn giáo và tính đa dạng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-071",
+    "topic": "JP01",
+    "level": 3,
+    "subtopic": "Giá trị văn hóa trong bối cảnh",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-072",
+    "topic": "JP01",
+    "level": 3,
+    "subtopic": "Gia đình và cộng đồng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-073",
+    "topic": "JP01",
+    "level": 3,
+    "subtopic": "Giáo dục và học đường",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-074",
+    "topic": "JP01",
+    "level": 3,
+    "subtopic": "Thể chế và xã hội",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP01-075",
+    "topic": "JP01",
+    "level": 3,
+    "subtopic": "Tôn giáo và tính đa dạng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-001",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Lễ quốc gia và nghỉ bù",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "constitution_day_may3"
+  },
+  {
+    "planned_id": "JP02-002",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Năm mới và đầu xuân",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "children_day_may5"
+  },
+  {
+    "planned_id": "JP02-003",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Sự kiện mùa hè",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "culture_day_nov3"
+  },
+  {
+    "planned_id": "JP02-004",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Sự kiện mùa thu và đông",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-005",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Nghi lễ đời người và biểu tượng",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-006",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Lễ quốc gia và nghỉ bù",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-007",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Năm mới và đầu xuân",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-008",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Sự kiện mùa hè",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-009",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Sự kiện mùa thu và đông",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-010",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Nghi lễ đời người và biểu tượng",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-011",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Lễ quốc gia và nghỉ bù",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-012",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Năm mới và đầu xuân",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-013",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Sự kiện mùa hè",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-014",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Sự kiện mùa thu và đông",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-015",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Nghi lễ đời người và biểu tượng",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-016",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Lễ quốc gia và nghỉ bù",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-017",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Năm mới và đầu xuân",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-018",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Sự kiện mùa hè",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-019",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Sự kiện mùa thu và đông",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-020",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Nghi lễ đời người và biểu tượng",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-021",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Lễ quốc gia và nghỉ bù",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-022",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Năm mới và đầu xuân",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-023",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Sự kiện mùa hè",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-024",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Sự kiện mùa thu và đông",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-025",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Nghi lễ đời người và biểu tượng",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-026",
+    "topic": "JP02",
+    "level": 1,
+    "subtopic": "Lễ quốc gia và nghỉ bù",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-027",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Lễ quốc gia và nghỉ bù",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "obon_not_national_holiday"
+  },
+  {
+    "planned_id": "JP02-028",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Năm mới và đầu xuân",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "mothersday_vs_national_calendar"
+  },
+  {
+    "planned_id": "JP02-029",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Sự kiện mùa hè",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-030",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Sự kiện mùa thu và đông",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-031",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Nghi lễ đời người và biểu tượng",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-032",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Lễ quốc gia và nghỉ bù",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-033",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Năm mới và đầu xuân",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-034",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Sự kiện mùa hè",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-035",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Sự kiện mùa thu và đông",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-036",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Nghi lễ đời người và biểu tượng",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-037",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Lễ quốc gia và nghỉ bù",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-038",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Năm mới và đầu xuân",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-039",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Sự kiện mùa hè",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-040",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Sự kiện mùa thu và đông",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-041",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Nghi lễ đời người và biểu tượng",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-042",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Lễ quốc gia và nghỉ bù",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-043",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Năm mới và đầu xuân",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-044",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Sự kiện mùa hè",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-045",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Sự kiện mùa thu và đông",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-046",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Nghi lễ đời người và biểu tượng",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-047",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Lễ quốc gia và nghỉ bù",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-048",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Năm mới và đầu xuân",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-049",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Sự kiện mùa hè",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-050",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Sự kiện mùa thu và đông",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-051",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Nghi lễ đời người và biểu tượng",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-052",
+    "topic": "JP02",
+    "level": 2,
+    "subtopic": "Lễ quốc gia và nghỉ bù",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-053",
+    "topic": "JP02",
+    "level": 3,
+    "subtopic": "Lễ quốc gia và nghỉ bù",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-054",
+    "topic": "JP02",
+    "level": 3,
+    "subtopic": "Năm mới và đầu xuân",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-055",
+    "topic": "JP02",
+    "level": 3,
+    "subtopic": "Sự kiện mùa hè",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-056",
+    "topic": "JP02",
+    "level": 3,
+    "subtopic": "Sự kiện mùa thu và đông",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-057",
+    "topic": "JP02",
+    "level": 3,
+    "subtopic": "Nghi lễ đời người và biểu tượng",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-058",
+    "topic": "JP02",
+    "level": 3,
+    "subtopic": "Lễ quốc gia và nghỉ bù",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-059",
+    "topic": "JP02",
+    "level": 3,
+    "subtopic": "Năm mới và đầu xuân",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-060",
+    "topic": "JP02",
+    "level": 3,
+    "subtopic": "Sự kiện mùa hè",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-061",
+    "topic": "JP02",
+    "level": 3,
+    "subtopic": "Sự kiện mùa thu và đông",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-062",
+    "topic": "JP02",
+    "level": 3,
+    "subtopic": "Nghi lễ đời người và biểu tượng",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-063",
+    "topic": "JP02",
+    "level": 3,
+    "subtopic": "Lễ quốc gia và nghỉ bù",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-064",
+    "topic": "JP02",
+    "level": 3,
+    "subtopic": "Năm mới và đầu xuân",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP02-065",
+    "topic": "JP02",
+    "level": 3,
+    "subtopic": "Sự kiện mùa hè",
+    "lead": "Hải Đăng và Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-001",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Ẩm thực và dụng cụ",
+    "lead": "Hải Đăng",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "oshibori_hands"
+  },
+  {
+    "planned_id": "JP03-002",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Nhà ở và tắm công cộng",
+    "lead": "Hải Đăng",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "tipping_not_customary"
+  },
+  {
+    "planned_id": "JP03-003",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Giao thông và nhà ga",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-004",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Mua sắm và dịch vụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-005",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Môi trường và ứng xử công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-006",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Ẩm thực và dụng cụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-007",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Nhà ở và tắm công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-008",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Giao thông và nhà ga",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-009",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Mua sắm và dịch vụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-010",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Môi trường và ứng xử công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-011",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Ẩm thực và dụng cụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-012",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Nhà ở và tắm công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-013",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Giao thông và nhà ga",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-014",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Mua sắm và dịch vụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-015",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Môi trường và ứng xử công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-016",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Ẩm thực và dụng cụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-017",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Nhà ở và tắm công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-018",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Giao thông và nhà ga",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-019",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Mua sắm và dịch vụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-020",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Môi trường và ứng xử công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-021",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Ẩm thực và dụng cụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-022",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Nhà ở và tắm công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-023",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Giao thông và nhà ga",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-024",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Mua sắm và dịch vụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-025",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Môi trường và ứng xử công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-026",
+    "topic": "JP03",
+    "level": 1,
+    "subtopic": "Ẩm thực và dụng cụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-027",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Ẩm thực và dụng cụ",
+    "lead": "Hải Đăng",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "onsen_wash_before_bath"
+  },
+  {
+    "planned_id": "JP03-028",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Nhà ở và tắm công cộng",
+    "lead": "Hải Đăng",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "large_luggage_clear_passage"
+  },
+  {
+    "planned_id": "JP03-029",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Giao thông và nhà ga",
+    "lead": "Hải Đăng",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "shoes_follow_local_instruction"
+  },
+  {
+    "planned_id": "JP03-030",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Mua sắm và dịch vụ",
+    "lead": "Hải Đăng",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "women_car_boy_exception"
+  },
+  {
+    "planned_id": "JP03-031",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Môi trường và ứng xử công cộng",
+    "lead": "Hải Đăng",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "phone_call_train"
+  },
+  {
+    "planned_id": "JP03-032",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Ẩm thực và dụng cụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-033",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Nhà ở và tắm công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-034",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Giao thông và nhà ga",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-035",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Mua sắm và dịch vụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-036",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Môi trường và ứng xử công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-037",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Ẩm thực và dụng cụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-038",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Nhà ở và tắm công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-039",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Giao thông và nhà ga",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-040",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Mua sắm và dịch vụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-041",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Môi trường và ứng xử công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-042",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Ẩm thực và dụng cụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-043",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Nhà ở và tắm công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-044",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Giao thông và nhà ga",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-045",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Mua sắm và dịch vụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-046",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Môi trường và ứng xử công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-047",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Ẩm thực và dụng cụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-048",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Nhà ở và tắm công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-049",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Giao thông và nhà ga",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-050",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Mua sắm và dịch vụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-051",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Môi trường và ứng xử công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-052",
+    "topic": "JP03",
+    "level": 2,
+    "subtopic": "Ẩm thực và dụng cụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-053",
+    "topic": "JP03",
+    "level": 3,
+    "subtopic": "Ẩm thực và dụng cụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-054",
+    "topic": "JP03",
+    "level": 3,
+    "subtopic": "Nhà ở và tắm công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-055",
+    "topic": "JP03",
+    "level": 3,
+    "subtopic": "Giao thông và nhà ga",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-056",
+    "topic": "JP03",
+    "level": 3,
+    "subtopic": "Mua sắm và dịch vụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-057",
+    "topic": "JP03",
+    "level": 3,
+    "subtopic": "Môi trường và ứng xử công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-058",
+    "topic": "JP03",
+    "level": 3,
+    "subtopic": "Ẩm thực và dụng cụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-059",
+    "topic": "JP03",
+    "level": 3,
+    "subtopic": "Nhà ở và tắm công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-060",
+    "topic": "JP03",
+    "level": 3,
+    "subtopic": "Giao thông và nhà ga",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-061",
+    "topic": "JP03",
+    "level": 3,
+    "subtopic": "Mua sắm và dịch vụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-062",
+    "topic": "JP03",
+    "level": 3,
+    "subtopic": "Môi trường và ứng xử công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-063",
+    "topic": "JP03",
+    "level": 3,
+    "subtopic": "Ẩm thực và dụng cụ",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-064",
+    "topic": "JP03",
+    "level": 3,
+    "subtopic": "Nhà ở và tắm công cộng",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP03-065",
+    "topic": "JP03",
+    "level": 3,
+    "subtopic": "Giao thông và nhà ga",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-001",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Giao tiếp và Ho Ren So",
+    "lead": "Hải Đăng",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "seiso_cleaning"
+  },
+  {
+    "planned_id": "JP04-002",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "5S và cải tiến",
+    "lead": "Hải Đăng",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "seiri_vs_seiton"
+  },
+  {
+    "planned_id": "JP04-003",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Tiếp khách và danh thiếp",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-004",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Thông tin và bảo mật",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-005",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Quấy rối và ranh giới ứng xử",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-006",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Giao tiếp và Ho Ren So",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-007",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "5S và cải tiến",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-008",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Tiếp khách và danh thiếp",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-009",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Thông tin và bảo mật",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-010",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Quấy rối và ranh giới ứng xử",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-011",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Giao tiếp và Ho Ren So",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-012",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "5S và cải tiến",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-013",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Tiếp khách và danh thiếp",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-014",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Thông tin và bảo mật",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-015",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Quấy rối và ranh giới ứng xử",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-016",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Giao tiếp và Ho Ren So",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-017",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "5S và cải tiến",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-018",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Tiếp khách và danh thiếp",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-019",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Thông tin và bảo mật",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-020",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Quấy rối và ranh giới ứng xử",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-021",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Giao tiếp và Ho Ren So",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-022",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "5S và cải tiến",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-023",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Tiếp khách và danh thiếp",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-024",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Thông tin và bảo mật",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-025",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Quấy rối và ranh giới ứng xử",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-026",
+    "topic": "JP04",
+    "level": 1,
+    "subtopic": "Giao tiếp và Ho Ren So",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-027",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Giao tiếp và Ho Ren So",
+    "lead": "Hải Đăng",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "report_lateness_workplace"
+  },
+  {
+    "planned_id": "JP04-028",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "5S và cải tiến",
+    "lead": "Hải Đăng",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "seiton_location_labels"
+  },
+  {
+    "planned_id": "JP04-029",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Tiếp khách và danh thiếp",
+    "lead": "Hải Đăng",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "screen_lock_away"
+  },
+  {
+    "planned_id": "JP04-030",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Thông tin và bảo mật",
+    "lead": "Hải Đăng",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "usb_follow_org_policy"
+  },
+  {
+    "planned_id": "JP04-031",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Quấy rối và ranh giới ứng xử",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-032",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Giao tiếp và Ho Ren So",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-033",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "5S và cải tiến",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-034",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Tiếp khách và danh thiếp",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-035",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Thông tin và bảo mật",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-036",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Quấy rối và ranh giới ứng xử",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-037",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Giao tiếp và Ho Ren So",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-038",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "5S và cải tiến",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-039",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Tiếp khách và danh thiếp",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-040",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Thông tin và bảo mật",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-041",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Quấy rối và ranh giới ứng xử",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-042",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Giao tiếp và Ho Ren So",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-043",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "5S và cải tiến",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-044",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Tiếp khách và danh thiếp",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-045",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Thông tin và bảo mật",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-046",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Quấy rối và ranh giới ứng xử",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-047",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Giao tiếp và Ho Ren So",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-048",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "5S và cải tiến",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-049",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Tiếp khách và danh thiếp",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-050",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Thông tin và bảo mật",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-051",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Quấy rối và ranh giới ứng xử",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-052",
+    "topic": "JP04",
+    "level": 2,
+    "subtopic": "Giao tiếp và Ho Ren So",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-053",
+    "topic": "JP04",
+    "level": 3,
+    "subtopic": "Giao tiếp và Ho Ren So",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-054",
+    "topic": "JP04",
+    "level": 3,
+    "subtopic": "5S và cải tiến",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-055",
+    "topic": "JP04",
+    "level": 3,
+    "subtopic": "Tiếp khách và danh thiếp",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-056",
+    "topic": "JP04",
+    "level": 3,
+    "subtopic": "Thông tin và bảo mật",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-057",
+    "topic": "JP04",
+    "level": 3,
+    "subtopic": "Quấy rối và ranh giới ứng xử",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-058",
+    "topic": "JP04",
+    "level": 3,
+    "subtopic": "Giao tiếp và Ho Ren So",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-059",
+    "topic": "JP04",
+    "level": 3,
+    "subtopic": "5S và cải tiến",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-060",
+    "topic": "JP04",
+    "level": 3,
+    "subtopic": "Tiếp khách và danh thiếp",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-061",
+    "topic": "JP04",
+    "level": 3,
+    "subtopic": "Thông tin và bảo mật",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-062",
+    "topic": "JP04",
+    "level": 3,
+    "subtopic": "Quấy rối và ranh giới ứng xử",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-063",
+    "topic": "JP04",
+    "level": 3,
+    "subtopic": "Giao tiếp và Ho Ren So",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-064",
+    "topic": "JP04",
+    "level": 3,
+    "subtopic": "5S và cải tiến",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP04-065",
+    "topic": "JP04",
+    "level": 3,
+    "subtopic": "Tiếp khách và danh thiếp",
+    "lead": "Hải Đăng",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-001",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Cổ đại và hình thành nhà nước",
+    "lead": "Minh Anh",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "ieyasu_edo_1603"
+  },
+  {
+    "planned_id": "JP05-002",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Heian và văn hóa quý tộc",
+    "lead": "Minh Anh",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "meiji_restoration_1868"
+  },
+  {
+    "planned_id": "JP05-003",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Mạc phủ và thời võ sĩ",
+    "lead": "Minh Anh",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "capital_kyoto_794"
+  },
+  {
+    "planned_id": "JP05-004",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Minh Trị và hiện đại hóa",
+    "lead": "Minh Anh",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "perry_uraga_1853"
+  },
+  {
+    "planned_id": "JP05-005",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Thế kỷ XX và hậu chiến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-006",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Cổ đại và hình thành nhà nước",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-007",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Heian và văn hóa quý tộc",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-008",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Mạc phủ và thời võ sĩ",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-009",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Minh Trị và hiện đại hóa",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-010",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Thế kỷ XX và hậu chiến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-011",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Cổ đại và hình thành nhà nước",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-012",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Heian và văn hóa quý tộc",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-013",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Mạc phủ và thời võ sĩ",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-014",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Minh Trị và hiện đại hóa",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-015",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Thế kỷ XX và hậu chiến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-016",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Cổ đại và hình thành nhà nước",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-017",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Heian và văn hóa quý tộc",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-018",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Mạc phủ và thời võ sĩ",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-019",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Minh Trị và hiện đại hóa",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-020",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Thế kỷ XX và hậu chiến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-021",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Cổ đại và hình thành nhà nước",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-022",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Heian và văn hóa quý tộc",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-023",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Mạc phủ và thời võ sĩ",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-024",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Minh Trị và hiện đại hóa",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-025",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Thế kỷ XX và hậu chiến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-026",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Cổ đại và hình thành nhà nước",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-027",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Heian và văn hóa quý tộc",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-028",
+    "topic": "JP05",
+    "level": 1,
+    "subtopic": "Mạc phủ và thời võ sĩ",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-029",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Cổ đại và hình thành nhà nước",
+    "lead": "Minh Anh",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "imperial_vs_postwar_constitution"
+  },
+  {
+    "planned_id": "JP05-030",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Heian và văn hóa quý tộc",
+    "lead": "Minh Anh",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "promulgation_vs_effect_1946_1947"
+  },
+  {
+    "planned_id": "JP05-031",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Mạc phủ và thời võ sĩ",
+    "lead": "Minh Anh",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "olympics_shinkansen_1964_pair"
+  },
+  {
+    "planned_id": "JP05-032",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Minh Trị và hiện đại hóa",
+    "lead": "Minh Anh",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "chronology_794_1603_1868"
+  },
+  {
+    "planned_id": "JP05-033",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Thế kỷ XX và hậu chiến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-034",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Cổ đại và hình thành nhà nước",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-035",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Heian và văn hóa quý tộc",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-036",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Mạc phủ và thời võ sĩ",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-037",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Minh Trị và hiện đại hóa",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-038",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Thế kỷ XX và hậu chiến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-039",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Cổ đại và hình thành nhà nước",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-040",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Heian và văn hóa quý tộc",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-041",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Mạc phủ và thời võ sĩ",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-042",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Minh Trị và hiện đại hóa",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-043",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Thế kỷ XX và hậu chiến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-044",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Cổ đại và hình thành nhà nước",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-045",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Heian và văn hóa quý tộc",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-046",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Mạc phủ và thời võ sĩ",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-047",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Minh Trị và hiện đại hóa",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-048",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Thế kỷ XX và hậu chiến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-049",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Cổ đại và hình thành nhà nước",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-050",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Heian và văn hóa quý tộc",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-051",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Mạc phủ và thời võ sĩ",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-052",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Minh Trị và hiện đại hóa",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-053",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Thế kỷ XX và hậu chiến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-054",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Cổ đại và hình thành nhà nước",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-055",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Heian và văn hóa quý tộc",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-056",
+    "topic": "JP05",
+    "level": 2,
+    "subtopic": "Mạc phủ và thời võ sĩ",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-057",
+    "topic": "JP05",
+    "level": 3,
+    "subtopic": "Cổ đại và hình thành nhà nước",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-058",
+    "topic": "JP05",
+    "level": 3,
+    "subtopic": "Heian và văn hóa quý tộc",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-059",
+    "topic": "JP05",
+    "level": 3,
+    "subtopic": "Mạc phủ và thời võ sĩ",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-060",
+    "topic": "JP05",
+    "level": 3,
+    "subtopic": "Minh Trị và hiện đại hóa",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-061",
+    "topic": "JP05",
+    "level": 3,
+    "subtopic": "Thế kỷ XX và hậu chiến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-062",
+    "topic": "JP05",
+    "level": 3,
+    "subtopic": "Cổ đại và hình thành nhà nước",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-063",
+    "topic": "JP05",
+    "level": 3,
+    "subtopic": "Heian và văn hóa quý tộc",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-064",
+    "topic": "JP05",
+    "level": 3,
+    "subtopic": "Mạc phủ và thời võ sĩ",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-065",
+    "topic": "JP05",
+    "level": 3,
+    "subtopic": "Minh Trị và hiện đại hóa",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-066",
+    "topic": "JP05",
+    "level": 3,
+    "subtopic": "Thế kỷ XX và hậu chiến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-067",
+    "topic": "JP05",
+    "level": 3,
+    "subtopic": "Cổ đại và hình thành nhà nước",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-068",
+    "topic": "JP05",
+    "level": 3,
+    "subtopic": "Heian và văn hóa quý tộc",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-069",
+    "topic": "JP05",
+    "level": 3,
+    "subtopic": "Mạc phủ và thời võ sĩ",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP05-070",
+    "topic": "JP05",
+    "level": 3,
+    "subtopic": "Minh Trị và hiện đại hóa",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-001",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Đảo và vùng",
+    "lead": "Minh Anh",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "four_main_islands"
+  },
+  {
+    "planned_id": "JP06-002",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Tỉnh và thành phố",
+    "lead": "Minh Anh",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "sapporo_hokkaido"
+  },
+  {
+    "planned_id": "JP06-003",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Địa hình khí hậu thiên tai",
+    "lead": "Minh Anh",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "eight_regions_scheme"
+  },
+  {
+    "planned_id": "JP06-004",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Di sản và điểm đến",
+    "lead": "Minh Anh",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "sendai_tohoku"
+  },
+  {
+    "planned_id": "JP06-005",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Đặc sản và địa phương",
+    "lead": "Minh Anh",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "fukuoka_kyushu"
+  },
+  {
+    "planned_id": "JP06-006",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Đảo và vùng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-007",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Tỉnh và thành phố",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-008",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Địa hình khí hậu thiên tai",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-009",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Di sản và điểm đến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-010",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Đặc sản và địa phương",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-011",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Đảo và vùng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-012",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Tỉnh và thành phố",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-013",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Địa hình khí hậu thiên tai",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-014",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Di sản và điểm đến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-015",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Đặc sản và địa phương",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-016",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Đảo và vùng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-017",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Tỉnh và thành phố",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-018",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Địa hình khí hậu thiên tai",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-019",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Di sản và điểm đến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-020",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Đặc sản và địa phương",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-021",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Đảo và vùng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-022",
+    "topic": "JP06",
+    "level": 1,
+    "subtopic": "Tỉnh và thành phố",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-023",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Đảo và vùng",
+    "lead": "Minh Anh",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "kinki_city_cluster"
+  },
+  {
+    "planned_id": "JP06-024",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Tỉnh và thành phố",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-025",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Địa hình khí hậu thiên tai",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-026",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Di sản và điểm đến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-027",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Đặc sản và địa phương",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-028",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Đảo và vùng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-029",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Tỉnh và thành phố",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-030",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Địa hình khí hậu thiên tai",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-031",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Di sản và điểm đến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-032",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Đặc sản và địa phương",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-033",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Đảo và vùng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-034",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Tỉnh và thành phố",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-035",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Địa hình khí hậu thiên tai",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-036",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Di sản và điểm đến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-037",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Đặc sản và địa phương",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-038",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Đảo và vùng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-039",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Tỉnh và thành phố",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-040",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Địa hình khí hậu thiên tai",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-041",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Di sản và điểm đến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-042",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Đặc sản và địa phương",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-043",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Đảo và vùng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-044",
+    "topic": "JP06",
+    "level": 2,
+    "subtopic": "Tỉnh và thành phố",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-045",
+    "topic": "JP06",
+    "level": 3,
+    "subtopic": "Đảo và vùng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-046",
+    "topic": "JP06",
+    "level": 3,
+    "subtopic": "Tỉnh và thành phố",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-047",
+    "topic": "JP06",
+    "level": 3,
+    "subtopic": "Địa hình khí hậu thiên tai",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-048",
+    "topic": "JP06",
+    "level": 3,
+    "subtopic": "Di sản và điểm đến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-049",
+    "topic": "JP06",
+    "level": 3,
+    "subtopic": "Đặc sản và địa phương",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-050",
+    "topic": "JP06",
+    "level": 3,
+    "subtopic": "Đảo và vùng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-051",
+    "topic": "JP06",
+    "level": 3,
+    "subtopic": "Tỉnh và thành phố",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-052",
+    "topic": "JP06",
+    "level": 3,
+    "subtopic": "Địa hình khí hậu thiên tai",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-053",
+    "topic": "JP06",
+    "level": 3,
+    "subtopic": "Di sản và điểm đến",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-054",
+    "topic": "JP06",
+    "level": 3,
+    "subtopic": "Đặc sản và địa phương",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP06-055",
+    "topic": "JP06",
+    "level": 3,
+    "subtopic": "Đảo và vùng",
+    "lead": "Minh Anh",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-001",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Anime và hãng phim",
+    "lead": "Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "one_piece_oda"
+  },
+  {
+    "planned_id": "JP07-002",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Manga và tác giả",
+    "lead": "Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "kimetsu_taisho_setting"
+  },
+  {
+    "planned_id": "JP07-003",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Âm nhạc và nghệ sĩ",
+    "lead": "Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "kimetsu_gotouge"
+  },
+  {
+    "planned_id": "JP07-004",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Văn học và nghệ thuật truyền thống",
+    "lead": "Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "luffy_pirate_king"
+  },
+  {
+    "planned_id": "JP07-005",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Liên kết tác phẩm nhân vật địa danh",
+    "lead": "Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "totoro_director"
+  },
+  {
+    "planned_id": "JP07-006",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Anime và hãng phim",
+    "lead": "Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "lemon_unnatural"
+  },
+  {
+    "planned_id": "JP07-007",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Manga và tác giả",
+    "lead": "Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "kickback_chainsaw"
+  },
+  {
+    "planned_id": "JP07-008",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Âm nhạc và nghệ sĩ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-009",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Văn học và nghệ thuật truyền thống",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-010",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Liên kết tác phẩm nhân vật địa danh",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-011",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Anime và hãng phim",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-012",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Manga và tác giả",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-013",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Âm nhạc và nghệ sĩ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-014",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Văn học và nghệ thuật truyền thống",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-015",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Liên kết tác phẩm nhân vật địa danh",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-016",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Anime và hãng phim",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-017",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Manga và tác giả",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-018",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Âm nhạc và nghệ sĩ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-019",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Văn học và nghệ thuật truyền thống",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-020",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Liên kết tác phẩm nhân vật địa danh",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-021",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Anime và hãng phim",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-022",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Manga và tác giả",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-023",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Âm nhạc và nghệ sĩ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-024",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Văn học và nghệ thuật truyền thống",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-025",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Liên kết tác phẩm nhân vật địa danh",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-026",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Anime và hãng phim",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-027",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Manga và tác giả",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-028",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Âm nhạc và nghệ sĩ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-029",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Văn học và nghệ thuật truyền thống",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-030",
+    "topic": "JP07",
+    "level": 1,
+    "subtopic": "Liên kết tác phẩm nhân vật địa danh",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-031",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Anime và hãng phim",
+    "lead": "Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "idol_yoasobi_oshi"
+  },
+  {
+    "planned_id": "JP07-032",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Manga và tác giả",
+    "lead": "Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "ghibli_multiple_directors"
+  },
+  {
+    "planned_id": "JP07-033",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Âm nhạc và nghệ sĩ",
+    "lead": "Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "spirited_score_vs_theme"
+  },
+  {
+    "planned_id": "JP07-034",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Văn học và nghệ thuật truyền thống",
+    "lead": "Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "music_liveaction_classification"
+  },
+  {
+    "planned_id": "JP07-035",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Liên kết tác phẩm nhân vật địa danh",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-036",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Anime và hãng phim",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-037",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Manga và tác giả",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-038",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Âm nhạc và nghệ sĩ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-039",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Văn học và nghệ thuật truyền thống",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-040",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Liên kết tác phẩm nhân vật địa danh",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-041",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Anime và hãng phim",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-042",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Manga và tác giả",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-043",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Âm nhạc và nghệ sĩ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-044",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Văn học và nghệ thuật truyền thống",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-045",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Liên kết tác phẩm nhân vật địa danh",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-046",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Anime và hãng phim",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-047",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Manga và tác giả",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-048",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Âm nhạc và nghệ sĩ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-049",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Văn học và nghệ thuật truyền thống",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-050",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Liên kết tác phẩm nhân vật địa danh",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-051",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Anime và hãng phim",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-052",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Manga và tác giả",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-053",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Âm nhạc và nghệ sĩ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-054",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Văn học và nghệ thuật truyền thống",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-055",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Liên kết tác phẩm nhân vật địa danh",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-056",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Anime và hãng phim",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-057",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Manga và tác giả",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-058",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Âm nhạc và nghệ sĩ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-059",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Văn học và nghệ thuật truyền thống",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-060",
+    "topic": "JP07",
+    "level": 2,
+    "subtopic": "Liên kết tác phẩm nhân vật địa danh",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-061",
+    "topic": "JP07",
+    "level": 3,
+    "subtopic": "Anime và hãng phim",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-062",
+    "topic": "JP07",
+    "level": 3,
+    "subtopic": "Manga và tác giả",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-063",
+    "topic": "JP07",
+    "level": 3,
+    "subtopic": "Âm nhạc và nghệ sĩ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-064",
+    "topic": "JP07",
+    "level": 3,
+    "subtopic": "Văn học và nghệ thuật truyền thống",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-065",
+    "topic": "JP07",
+    "level": 3,
+    "subtopic": "Liên kết tác phẩm nhân vật địa danh",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-066",
+    "topic": "JP07",
+    "level": 3,
+    "subtopic": "Anime và hãng phim",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-067",
+    "topic": "JP07",
+    "level": 3,
+    "subtopic": "Manga và tác giả",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-068",
+    "topic": "JP07",
+    "level": 3,
+    "subtopic": "Âm nhạc và nghệ sĩ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-069",
+    "topic": "JP07",
+    "level": 3,
+    "subtopic": "Văn học và nghệ thuật truyền thống",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-070",
+    "topic": "JP07",
+    "level": 3,
+    "subtopic": "Liên kết tác phẩm nhân vật địa danh",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-071",
+    "topic": "JP07",
+    "level": 3,
+    "subtopic": "Anime và hãng phim",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-072",
+    "topic": "JP07",
+    "level": 3,
+    "subtopic": "Manga và tác giả",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-073",
+    "topic": "JP07",
+    "level": 3,
+    "subtopic": "Âm nhạc và nghệ sĩ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-074",
+    "topic": "JP07",
+    "level": 3,
+    "subtopic": "Văn học và nghệ thuật truyền thống",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP07-075",
+    "topic": "JP07",
+    "level": 3,
+    "subtopic": "Liên kết tác phẩm nhân vật địa danh",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-001",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Hệ chữ và cách đọc",
+    "lead": "Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "nihongo_meaning"
+  },
+  {
+    "planned_id": "JP08-002",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Lời chào và giao tiếp",
+    "lead": "Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "experience_takoto"
+  },
+  {
+    "planned_id": "JP08-003",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Số đếm ngày giờ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-004",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Biển báo và thuật ngữ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-005",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Hiểu ngữ cảnh và phân biệt cách nói",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-006",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Hệ chữ và cách đọc",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-007",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Lời chào và giao tiếp",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-008",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Số đếm ngày giờ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-009",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Biển báo và thuật ngữ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-010",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Hiểu ngữ cảnh và phân biệt cách nói",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-011",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Hệ chữ và cách đọc",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-012",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Lời chào và giao tiếp",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-013",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Số đếm ngày giờ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-014",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Biển báo và thuật ngữ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-015",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Hiểu ngữ cảnh và phân biệt cách nói",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-016",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Hệ chữ và cách đọc",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-017",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Lời chào và giao tiếp",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-018",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Số đếm ngày giờ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-019",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Biển báo và thuật ngữ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-020",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Hiểu ngữ cảnh và phân biệt cách nói",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-021",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Hệ chữ và cách đọc",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-022",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Lời chào và giao tiếp",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-023",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Số đếm ngày giờ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-024",
+    "topic": "JP08",
+    "level": 1,
+    "subtopic": "Biển báo và thuật ngữ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-025",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Hệ chữ và cách đọc",
+    "lead": "Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "yukkuri_vs_mouichido"
+  },
+  {
+    "planned_id": "JP08-026",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Lời chào và giao tiếp",
+    "lead": "Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "experience_vs_thisyear"
+  },
+  {
+    "planned_id": "JP08-027",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Số đếm ngày giờ",
+    "lead": "Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "node_reason_leave"
+  },
+  {
+    "planned_id": "JP08-028",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Biển báo và thuật ngữ",
+    "lead": "Anh Tuấn",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "permission_buy_return"
+  },
+  {
+    "planned_id": "JP08-029",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Hiểu ngữ cảnh và phân biệt cách nói",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-030",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Hệ chữ và cách đọc",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-031",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Lời chào và giao tiếp",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-032",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Số đếm ngày giờ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-033",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Biển báo và thuật ngữ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-034",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Hiểu ngữ cảnh và phân biệt cách nói",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-035",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Hệ chữ và cách đọc",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-036",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Lời chào và giao tiếp",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-037",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Số đếm ngày giờ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-038",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Biển báo và thuật ngữ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-039",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Hiểu ngữ cảnh và phân biệt cách nói",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-040",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Hệ chữ và cách đọc",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-041",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Lời chào và giao tiếp",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-042",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Số đếm ngày giờ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-043",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Biển báo và thuật ngữ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-044",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Hiểu ngữ cảnh và phân biệt cách nói",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-045",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Hệ chữ và cách đọc",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-046",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Lời chào và giao tiếp",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-047",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Số đếm ngày giờ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-048",
+    "topic": "JP08",
+    "level": 2,
+    "subtopic": "Biển báo và thuật ngữ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-049",
+    "topic": "JP08",
+    "level": 3,
+    "subtopic": "Hệ chữ và cách đọc",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-050",
+    "topic": "JP08",
+    "level": 3,
+    "subtopic": "Lời chào và giao tiếp",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-051",
+    "topic": "JP08",
+    "level": 3,
+    "subtopic": "Số đếm ngày giờ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-052",
+    "topic": "JP08",
+    "level": 3,
+    "subtopic": "Biển báo và thuật ngữ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-053",
+    "topic": "JP08",
+    "level": 3,
+    "subtopic": "Hiểu ngữ cảnh và phân biệt cách nói",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-054",
+    "topic": "JP08",
+    "level": 3,
+    "subtopic": "Hệ chữ và cách đọc",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-055",
+    "topic": "JP08",
+    "level": 3,
+    "subtopic": "Lời chào và giao tiếp",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-056",
+    "topic": "JP08",
+    "level": 3,
+    "subtopic": "Số đếm ngày giờ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-057",
+    "topic": "JP08",
+    "level": 3,
+    "subtopic": "Biển báo và thuật ngữ",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-058",
+    "topic": "JP08",
+    "level": 3,
+    "subtopic": "Hiểu ngữ cảnh và phân biệt cách nói",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-059",
+    "topic": "JP08",
+    "level": 3,
+    "subtopic": "Hệ chữ và cách đọc",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP08-060",
+    "topic": "JP08",
+    "level": 3,
+    "subtopic": "Lời chào và giao tiếp",
+    "lead": "Anh Tuấn",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-001",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Khoa học và không gian",
+    "lead": "Chia theo tiểu mục",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "hayabusa2_spacecraft"
+  },
+  {
+    "planned_id": "JP09-002",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Công nghệ và sản phẩm",
+    "lead": "Chia theo tiểu mục",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "worldcup_2002_japan_korea"
+  },
+  {
+    "planned_id": "JP09-003",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Kinh tế và công nghiệp",
+    "lead": "Chia theo tiểu mục",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "japanese_yen"
+  },
+  {
+    "planned_id": "JP09-004",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Thể thao và sự kiện",
+    "lead": "Chia theo tiểu mục",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "kendo_bamboo_sword"
+  },
+  {
+    "planned_id": "JP09-005",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Quan hệ Việt Nam Nhật Bản",
+    "lead": "Chia theo tiểu mục",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "judo_olympics_debut_1964"
+  },
+  {
+    "planned_id": "JP09-006",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Khoa học và không gian",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-007",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Công nghệ và sản phẩm",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-008",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Kinh tế và công nghiệp",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-009",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Thể thao và sự kiện",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-010",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Quan hệ Việt Nam Nhật Bản",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-011",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Khoa học và không gian",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-012",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Công nghệ và sản phẩm",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-013",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Kinh tế và công nghiệp",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-014",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Thể thao và sự kiện",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-015",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Quan hệ Việt Nam Nhật Bản",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-016",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Khoa học và không gian",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-017",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Công nghệ và sản phẩm",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-018",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Kinh tế và công nghiệp",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-019",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Thể thao và sự kiện",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-020",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Quan hệ Việt Nam Nhật Bản",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-021",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Khoa học và không gian",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-022",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Công nghệ và sản phẩm",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-023",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Kinh tế và công nghiệp",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-024",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Thể thao và sự kiện",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-025",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Quan hệ Việt Nam Nhật Bản",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-026",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Khoa học và không gian",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-027",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Công nghệ và sản phẩm",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-028",
+    "topic": "JP09",
+    "level": 1,
+    "subtopic": "Kinh tế và công nghiệp",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-029",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Khoa học và không gian",
+    "lead": "Chia theo tiểu mục",
+    "status": "authored_source_reviewed",
+    "source_status": "requires_item_level_verification",
+    "question_file": "Goi_luyen_tuan_01/NGAN_HANG_60_CAU_DOT_01.json",
+    "fact_key": "diplomatic_50years_2023"
+  },
+  {
+    "planned_id": "JP09-030",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Công nghệ và sản phẩm",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-031",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Kinh tế và công nghiệp",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-032",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Thể thao và sự kiện",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-033",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Quan hệ Việt Nam Nhật Bản",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-034",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Khoa học và không gian",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-035",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Công nghệ và sản phẩm",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-036",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Kinh tế và công nghiệp",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-037",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Thể thao và sự kiện",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-038",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Quan hệ Việt Nam Nhật Bản",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-039",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Khoa học và không gian",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-040",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Công nghệ và sản phẩm",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-041",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Kinh tế và công nghiệp",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-042",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Thể thao và sự kiện",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-043",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Quan hệ Việt Nam Nhật Bản",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-044",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Khoa học và không gian",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-045",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Công nghệ và sản phẩm",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-046",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Kinh tế và công nghiệp",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-047",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Thể thao và sự kiện",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-048",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Quan hệ Việt Nam Nhật Bản",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-049",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Khoa học và không gian",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-050",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Công nghệ và sản phẩm",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-051",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Kinh tế và công nghiệp",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-052",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Thể thao và sự kiện",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-053",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Quan hệ Việt Nam Nhật Bản",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-054",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Khoa học và không gian",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-055",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Công nghệ và sản phẩm",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-056",
+    "topic": "JP09",
+    "level": 2,
+    "subtopic": "Kinh tế và công nghiệp",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-057",
+    "topic": "JP09",
+    "level": 3,
+    "subtopic": "Khoa học và không gian",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-058",
+    "topic": "JP09",
+    "level": 3,
+    "subtopic": "Công nghệ và sản phẩm",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-059",
+    "topic": "JP09",
+    "level": 3,
+    "subtopic": "Kinh tế và công nghiệp",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-060",
+    "topic": "JP09",
+    "level": 3,
+    "subtopic": "Thể thao và sự kiện",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-061",
+    "topic": "JP09",
+    "level": 3,
+    "subtopic": "Quan hệ Việt Nam Nhật Bản",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-062",
+    "topic": "JP09",
+    "level": 3,
+    "subtopic": "Khoa học và không gian",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-063",
+    "topic": "JP09",
+    "level": 3,
+    "subtopic": "Công nghệ và sản phẩm",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-064",
+    "topic": "JP09",
+    "level": 3,
+    "subtopic": "Kinh tế và công nghiệp",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-065",
+    "topic": "JP09",
+    "level": 3,
+    "subtopic": "Thể thao và sự kiện",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-066",
+    "topic": "JP09",
+    "level": 3,
+    "subtopic": "Quan hệ Việt Nam Nhật Bản",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-067",
+    "topic": "JP09",
+    "level": 3,
+    "subtopic": "Khoa học và không gian",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-068",
+    "topic": "JP09",
+    "level": 3,
+    "subtopic": "Công nghệ và sản phẩm",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-069",
+    "topic": "JP09",
+    "level": 3,
+    "subtopic": "Kinh tế và công nghiệp",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  },
+  {
+    "planned_id": "JP09-070",
+    "topic": "JP09",
+    "level": 3,
+    "subtopic": "Thể thao và sự kiện",
+    "lead": "Chia theo tiểu mục",
+    "status": "planned_not_authored",
+    "source_status": "requires_item_level_verification"
+  }
+]

@@ -1,0 +1,2200 @@
+[
+  {
+    "id": "JP01-001",
+    "topic": "JP01",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Trong hệ thống trường phổ thông cơ bản của Nhật Bản, bậc tiểu học kéo dài bao nhiêu năm?",
+    "options": [
+      "9 năm",
+      "5 năm",
+      "6 năm",
+      "7 năm"
+    ],
+    "answer": "C",
+    "explanation": "Tiểu học kéo dài sáu năm; chín năm là tổng tiểu học và trung học cơ sở.",
+    "sources": [
+      {
+        "id": "SCH",
+        "publisher": "Web Japan",
+        "title": "Schools",
+        "url": "https://web-japan.org/kidsweb/explore/schools/"
+      }
+    ],
+    "source_locator": "đoạn mở đầu",
+    "keywords": [
+      "primary_school_six_years",
+      "JP01"
+    ],
+    "fact_key": "primary_school_six_years",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP01-002",
+    "topic": "JP01",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Hai viện của Quốc hội Nhật Bản là cặp nào?",
+    "options": [
+      "Hạ viện và Nội các",
+      "Nội các và Hội đồng thống đốc",
+      "Hạ viện và Thượng viện",
+      "Thượng viện và Tòa án Tối cao"
+    ],
+    "answer": "C",
+    "explanation": "Quốc hội gồm House of Representatives và House of Councillors. Nội các thuộc hành pháp.",
+    "sources": [
+      {
+        "id": "GOV",
+        "publisher": "Web Japan",
+        "title": "Government",
+        "url": "https://web-japan.org/kidsweb/explore/government/"
+      }
+    ],
+    "source_locator": "đoạn National Diet",
+    "keywords": [
+      "diet_two_houses",
+      "JP01"
+    ],
+    "fact_key": "diet_two_houses",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP01-031",
+    "topic": "JP01",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Nhóm nào khớp với ba nguyên tắc Hiến pháp Nhật Bản hiện hành mà Web Japan giới thiệu?",
+    "options": [
+      "Chủ quyền nhân dân, tôn trọng quyền con người, quyền lập pháp thuộc Nội các",
+      "Chủ quyền nhân dân, tôn trọng quyền con người, từ bỏ chiến tranh",
+      "Chủ quyền Thiên hoàng, tôn trọng quyền con người, từ bỏ chiến tranh",
+      "Chủ quyền nhân dân, quyền lực tư pháp thuộc Nội các, từ bỏ chiến tranh"
+    ],
+    "answer": "B",
+    "explanation": "Nguồn nêu ba nguyên tắc trong đáp án. Quyền lập pháp thuộc Quốc hội, không thuộc Nội các.",
+    "sources": [
+      {
+        "id": "GOV",
+        "publisher": "Web Japan",
+        "title": "Government",
+        "url": "https://web-japan.org/kidsweb/explore/government/"
+      }
+    ],
+    "source_locator": "đoạn đầu",
+    "keywords": [
+      "constitution_three_principles",
+      "JP01"
+    ],
+    "fact_key": "constitution_three_principles",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP02-001",
+    "topic": "JP02",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Ngày kỷ niệm Hiến pháp của Nhật Bản được ấn định vào ngày nào?",
+    "options": [
+      "Ngày 3 tháng 5",
+      "Ngày 29 tháng 4",
+      "Ngày 23 tháng 11",
+      "Ngày 3 tháng 11"
+    ],
+    "answer": "A",
+    "explanation": "Ngày 3 tháng 5 kỷ niệm Hiến pháp có hiệu lực, không phải ngày ban hành.",
+    "sources": [
+      {
+        "id": "HOL",
+        "publisher": "Văn phòng Nội các Nhật Bản",
+        "title": "Ngày lễ quốc gia",
+        "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+      }
+    ],
+    "source_locator": "bảng mục đích ngày lễ",
+    "keywords": [
+      "constitution_day_may3",
+      "JP02"
+    ],
+    "fact_key": "constitution_day_may3",
+    "ppt_slides_related": [
+      29
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP02-002",
+    "topic": "JP02",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Ngày Trẻ em của Nhật Bản được ấn định vào ngày nào?",
+    "options": [
+      "Ngày 15 tháng 11",
+      "Ngày 7 tháng 7",
+      "Ngày 3 tháng 3",
+      "Ngày 5 tháng 5"
+    ],
+    "answer": "D",
+    "explanation": "Ngày 5 tháng 5 là ngày lễ quốc gia dành cho trẻ em. Ngày 15 tháng 11 gắn với Shichi Go San, một sự kiện khác.",
+    "sources": [
+      {
+        "id": "HOL",
+        "publisher": "Văn phòng Nội các Nhật Bản",
+        "title": "Ngày lễ quốc gia",
+        "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+      }
+    ],
+    "source_locator": "bảng ngày lễ",
+    "keywords": [
+      "children_day_may5",
+      "JP02"
+    ],
+    "fact_key": "children_day_may5",
+    "ppt_slides_related": [
+      28,
+      29
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP02-027",
+    "topic": "JP02",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Trong các dịp sau, dịp nào không được liệt kê là một ngày lễ quốc gia trong bảng Nội các năm 2026?",
+    "options": [
+      "Obon",
+      "Ngày của Núi",
+      "Ngày Văn hóa",
+      "Ngày Kính lão"
+    ],
+    "answer": "A",
+    "explanation": "Obon là dịp truyền thống; việc một cơ quan nghỉ Obon không biến nó thành ngày lễ quốc gia trong bảng này.",
+    "sources": [
+      {
+        "id": "HOL",
+        "publisher": "Văn phòng Nội các Nhật Bản",
+        "title": "Ngày lễ quốc gia",
+        "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+      }
+    ],
+    "source_locator": "bảng năm 2026",
+    "keywords": [
+      "obon_not_national_holiday",
+      "JP02"
+    ],
+    "fact_key": "obon_not_national_holiday",
+    "ppt_slides_related": [
+      28
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP03-001",
+    "topic": "JP03",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Khăn oshibori được đưa ra trước bữa ăn chủ yếu dùng để làm gì?",
+    "options": [
+      "Lau bát trước khi lấy thức ăn",
+      "Lau tay",
+      "Bọc đũa đã dùng",
+      "Lau mặt sau khi ăn"
+    ],
+    "answer": "B",
+    "explanation": "JNTO hướng dẫn dùng oshibori lau tay trước khi ăn.",
+    "sources": [
+      {
+        "id": "CUSTOM",
+        "publisher": "JNTO",
+        "title": "Japanese Customs and Etiquette",
+        "url": "https://www.japan.travel/en/responsible-travel-guide/japanese-customs-and-etiquette/"
+      }
+    ],
+    "source_locator": "Wet towels",
+    "keywords": [
+      "oshibori_hands",
+      "JP03"
+    ],
+    "fact_key": "oshibori_hands",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP03-027",
+    "topic": "JP03",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Bạn chuẩn bị vào bể onsen chung. Trình tự nào phù hợp với hướng dẫn JNTO?",
+    "options": [
+      "Tắm rửa và xả sạch xà phòng rồi mới vào bể",
+      "Vào bể rồi mới dùng xà phòng",
+      "Chỉ ngâm chân rồi dùng bể làm nơi tắm rửa",
+      "Xoa xà phòng lên người rồi vào bể để xả"
+    ],
+    "answer": "A",
+    "explanation": "Làm sạch cơ thể và xả xà phòng ở khu tắm trước khi ngâm. Câu hỏi xét bể tắm chung theo hướng dẫn này.",
+    "sources": [
+      {
+        "id": "CUSTOM",
+        "publisher": "JNTO",
+        "title": "Japanese Customs and Etiquette",
+        "url": "https://www.japan.travel/en/responsible-travel-guide/japanese-customs-and-etiquette/"
+      }
+    ],
+    "source_locator": "Hot spring bathing",
+    "keywords": [
+      "onsen_wash_before_bath",
+      "JP03"
+    ],
+    "fact_key": "onsen_wash_before_bath",
+    "ppt_slides_related": [
+      33
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP03-028",
+    "topic": "JP03",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Vali không vừa giá hành lý trên tàu JR East. Nên chọn vị trí nào?",
+    "options": [
+      "Giữa lối đi và nhờ người khác bước qua",
+      "Trên ghế trống dù nhân viên yêu cầu chuyển đi",
+      "Ngay trước cửa lên xuống để dễ lấy",
+      "Khu hành lý phù hợp hoặc nơi không cản lối đi"
+    ],
+    "answer": "D",
+    "explanation": "JR East yêu cầu hành lý lớn không cản lối đi và cửa tàu; làm theo hướng dẫn tại chỗ.",
+    "sources": [
+      {
+        "id": "JR",
+        "publisher": "JR East",
+        "title": "Q and A Guide",
+        "url": "https://www.jreast.co.jp/multi/ticket/pdf/etiquette_e.pdf"
+      }
+    ],
+    "source_locator": "trang PDF 11",
+    "keywords": [
+      "large_luggage_clear_passage",
+      "JP03"
+    ],
+    "fact_key": "large_luggage_clear_passage",
+    "ppt_slides_related": [
+      88
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP04-001",
+    "topic": "JP04",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Trong 5S, Seiso gắn trực tiếp với hoạt động nào?",
+    "options": [
+      "Phân loại vật cần và không cần",
+      "Bố trí đồ vật theo vị trí thuận tiện",
+      "Duy trì thói quen tuân thủ",
+      "Làm vệ sinh nơi làm việc"
+    ],
+    "answer": "D",
+    "explanation": "Seiso là 清掃, thường diễn đạt là làm sạch. Seiri và Seiton là hai bước khác.",
+    "sources": [
+      {
+        "id": "JICA",
+        "publisher": "JICA",
+        "title": "5S Kaizen TQM",
+        "url": "https://www.jica.go.jp/activities/issues/health/5S-KAIZEN-TQM-02/about.html"
+      },
+      {
+        "id": "JICA_EN",
+        "publisher": "JICA",
+        "title": "5S Kaizen TQM evaluation 2013",
+        "url": "https://www.jica.go.jp/Resource/english/our_work/evaluation/tech_and_grant/program/thematic/c8h0vm000001rgwp-att/2013_01.pdf"
+      }
+    ],
+    "source_locator": "định nghĩa 5S; bảng tại trang PDF 41",
+    "keywords": [
+      "seiso_cleaning",
+      "JP04"
+    ],
+    "fact_key": "seiso_cleaning",
+    "ppt_slides_related": [
+      67,
+      68
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP04-027",
+    "topic": "JP04",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Bạn biết sẽ đến nơi làm việc muộn. Hành động nào phù hợp với tình huống giao tiếp được luyện trong Irodori bài 14?",
+    "options": [
+      "Chỉ đăng lên trang cá nhân và coi là đã báo",
+      "Liên hệ nơi làm việc, báo muộn và giải thích ngắn gọn",
+      "Chờ đến nơi rồi mới xem có ai hỏi",
+      "Nhờ người khác chấm công thay để giữ giờ"
+    ],
+    "answer": "B",
+    "explanation": "Bài học luyện gọi điện báo trễ hoặc xin nghỉ. Tình huống không xác lập một mức phạt chung cho mọi công ty.",
+    "sources": [
+      {
+        "id": "L14",
+        "publisher": "Japan Foundation",
+        "title": "Irodori Elementary 1 bài 14",
+        "url": "https://www.irodori.jpf.go.jp/assets/data/elementary01/pdf/Y_L14.pdf"
+      }
+    ],
+    "source_locator": "mục 1 báo muộn",
+    "keywords": [
+      "report_lateness_workplace",
+      "JP04"
+    ],
+    "fact_key": "report_lateness_workplace",
+    "ppt_slides_related": [
+      60
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP05-001",
+    "topic": "JP05",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Ai thành lập Mạc phủ Edo năm 1603?",
+    "options": [
+      "Tokugawa Ieyasu",
+      "Toyotomi Hideyoshi",
+      "Minamoto no Yoritomo",
+      "Ashikaga Takauji"
+    ],
+    "answer": "A",
+    "explanation": "Ieyasu gắn với Mạc phủ Edo; Yoritomo và Takauji gắn với các mạc phủ khác.",
+    "sources": [
+      {
+        "id": "HIS",
+        "publisher": "Web Japan",
+        "title": "History",
+        "url": "https://web-japan.org/kidsweb/explore/history/"
+      }
+    ],
+    "source_locator": "mốc 1603",
+    "keywords": [
+      "ieyasu_edo_1603",
+      "JP05"
+    ],
+    "fact_key": "ieyasu_edo_1603",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP05-002",
+    "topic": "JP05",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Minh Trị Duy Tân gắn với mốc năm nào?",
+    "options": [
+      "1853",
+      "1603",
+      "1868",
+      "1889"
+    ],
+    "answer": "C",
+    "explanation": "Mốc chuẩn dùng trong bài là 1868. Năm 1853 gắn với Perry; 1889 với Hiến pháp Đế quốc.",
+    "sources": [
+      {
+        "id": "HIS",
+        "publisher": "Web Japan",
+        "title": "History",
+        "url": "https://web-japan.org/kidsweb/explore/history/"
+      }
+    ],
+    "source_locator": "mốc 1868",
+    "keywords": [
+      "meiji_restoration_1868",
+      "JP05"
+    ],
+    "fact_key": "meiji_restoration_1868",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP06-001",
+    "topic": "JP06",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Bộ nào gồm đúng bốn đảo chính của Nhật Bản?",
+    "options": [
+      "Hokkaido Honshu Shikoku Kyushu",
+      "Hokkaido Honshu Okinawa Kyushu",
+      "Honshu Shikoku Okinawa Sado",
+      "Hokkaido Shikoku Okinawa Sado"
+    ],
+    "answer": "A",
+    "explanation": "Bốn đảo chính là Hokkaido, Honshu, Shikoku và Kyushu. Cách gọi này không có nghĩa Nhật chỉ có bốn đảo.",
+    "sources": [
+      {
+        "id": "ISLANDS",
+        "publisher": "Web Japan",
+        "title": "A Country of Islands",
+        "url": "https://web-japan.org/nipponia/nipponia37/en/feature/feature01.html"
+      }
+    ],
+    "source_locator": "phần bốn đảo chính",
+    "keywords": [
+      "four_main_islands",
+      "JP06"
+    ],
+    "fact_key": "four_main_islands",
+    "ppt_slides_related": [
+      21
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP06-002",
+    "topic": "JP06",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Thành phố Sapporo nằm ở đâu?",
+    "options": [
+      "Hokkaido",
+      "Tohoku",
+      "Kyushu",
+      "Shikoku"
+    ],
+    "answer": "A",
+    "explanation": "Sapporo thuộc Hokkaido; Sendai là thành phố tiêu biểu ở Tohoku.",
+    "sources": [
+      {
+        "id": "GEO",
+        "publisher": "Web Japan",
+        "title": "Regions of Japan",
+        "url": "https://web-japan.org/kidsweb/explore/regions/"
+      }
+    ],
+    "source_locator": "đoạn thành phố",
+    "keywords": [
+      "sapporo_hokkaido",
+      "JP06"
+    ],
+    "fact_key": "sapporo_hokkaido",
+    "ppt_slides_related": [
+      21
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP07-001",
+    "topic": "JP07",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Ai là tác giả manga ONE PIECE?",
+    "options": [
+      "Masashi Kishimoto",
+      "Koyoharu Gotouge",
+      "Akira Toriyama",
+      "Eiichiro Oda"
+    ],
+    "answer": "D",
+    "explanation": "Trang Shonen Jump ghi tác giả 尾田栄一郎, đọc là Oda Eiichiro.",
+    "sources": [
+      {
+        "id": "ONE",
+        "publisher": "Shueisha Shonen Jump",
+        "title": "ONE PIECE",
+        "url": "https://www.shonenjump.com/j/rensai/onepiece/"
+      }
+    ],
+    "source_locator": "đầu trang tác phẩm",
+    "keywords": [
+      "one_piece_oda",
+      "JP07"
+    ],
+    "fact_key": "one_piece_oda",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP07-002",
+    "topic": "JP07",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Theo giới thiệu manga chính thức, Kimetsu no Yaiba lấy bối cảnh Nhật Bản thời nào?",
+    "options": [
+      "Edo",
+      "Heian",
+      "Reiwa",
+      "Taisho"
+    ],
+    "answer": "D",
+    "explanation": "Shonen Jump nêu bối cảnh là 大正日本, tức Nhật Bản thời Taisho. Đây là bối cảnh hư cấu của tác phẩm.",
+    "sources": [
+      {
+        "id": "KIM",
+        "publisher": "Shueisha Shonen Jump",
+        "title": "Kimetsu no Yaiba",
+        "url": "https://sp.shonenjump.com/j/rensai/kimetsu/"
+      }
+    ],
+    "source_locator": "đoạn giới thiệu",
+    "keywords": [
+      "kimetsu_taisho_setting",
+      "JP07"
+    ],
+    "fact_key": "kimetsu_taisho_setting",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP07-031",
+    "topic": "JP07",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Cặp ca khúc và nghệ sĩ nào đúng với opening mùa đầu anime Oshi no Ko?",
+    "options": [
+      "Idol và Kenshi Yonezu",
+      "Idol và YOASOBI",
+      "KICK BACK và Joe Hisaishi",
+      "Lemon và YOASOBI"
+    ],
+    "answer": "B",
+    "explanation": "Thông báo chính thức xác nhận YOASOBI biểu diễn Idol. Cần nhớ cả bài và nghệ sĩ.",
+    "sources": [
+      {
+        "id": "IDOL",
+        "publisher": "Ban sản xuất Oshi no Ko",
+        "title": "Opening Idol",
+        "url": "https://ichigoproduction.com/Season1/news/index00280000.html"
+      }
+    ],
+    "source_locator": "thông báo opening",
+    "keywords": [
+      "idol_yoasobi_oshi",
+      "JP07"
+    ],
+    "fact_key": "idol_yoasobi_oshi",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP08-001",
+    "topic": "JP08",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Từ 「日本語」 chỉ ngôn ngữ nào?",
+    "options": [
+      "Tiếng Trung",
+      "Tiếng Hàn",
+      "Tiếng Nhật",
+      "Tiếng Anh"
+    ],
+    "answer": "C",
+    "explanation": "日本語 đọc là にほんご, Nihongo.",
+    "sources": [
+      {
+        "id": "L2",
+        "publisher": "Japan Foundation",
+        "title": "Irodori Starter bài 2",
+        "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L02.pdf"
+      }
+    ],
+    "source_locator": "từ vựng về ngôn ngữ",
+    "keywords": [
+      "nihongo_meaning",
+      "JP08"
+    ],
+    "fact_key": "nihongo_meaning",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP08-025",
+    "topic": "JP08",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Bạn nghe chưa kịp vì người đối diện nói nhanh. Cụm nào trực tiếp yêu cầu nói chậm hơn?",
+    "options": [
+      "もう一度、お願いします",
+      "ありがとうございます",
+      "ゆっくり、お願いします",
+      "わかりました"
+    ],
+    "answer": "C",
+    "explanation": "ゆっくり nhấn vào tốc độ chậm; もう一度 yêu cầu thêm một lần. Hai yêu cầu có thể phối hợp nhưng khác trọng tâm.",
+    "sources": [
+      {
+        "id": "L2",
+        "publisher": "Japan Foundation",
+        "title": "Irodori Starter bài 2",
+        "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L02.pdf"
+      }
+    ],
+    "source_locator": "mục hỏi lại",
+    "keywords": [
+      "yukkuri_vs_mouichido",
+      "JP08"
+    ],
+    "fact_key": "yukkuri_vs_mouichido",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP09-001",
+    "topic": "JP09",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Hayabusa2 là tên gắn với lĩnh vực nào trong thông báo JAXA về Ryugu?",
+    "options": [
+      "Mạng phát thanh truyền hình",
+      "Tàu cao tốc đường sắt",
+      "Thiết bị siêu âm bệnh viện",
+      "Thăm dò không gian"
+    ],
+    "answer": "D",
+    "explanation": "Hayabusa2 là tàu thăm dò tiểu hành tinh; không nhầm với tên dịch vụ giao thông hoặc sản phẩm khác.",
+    "sources": [
+      {
+        "id": "JAXA",
+        "publisher": "JAXA ISAS",
+        "title": "Xác nhận mẫu Ryugu năm 2020",
+        "url": "https://www.isas.jaxa.jp/en/topics/002525.html"
+      }
+    ],
+    "source_locator": "tiêu đề và đoạn đầu",
+    "keywords": [
+      "hayabusa2_spacecraft",
+      "JP09"
+    ],
+    "fact_key": "hayabusa2_spacecraft",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP09-002",
+    "topic": "JP09",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Nhật Bản đồng đăng cai FIFA World Cup 2002 với nước nào?",
+    "options": [
+      "Australia",
+      "Hàn Quốc",
+      "Trung Quốc",
+      "Thái Lan"
+    ],
+    "answer": "B",
+    "explanation": "Giải năm 2002 do Nhật Bản và Hàn Quốc đồng đăng cai.",
+    "sources": [
+      {
+        "id": "SPORT",
+        "publisher": "Web Japan",
+        "title": "Sports",
+        "url": "https://web-japan.org/kidsweb/explore/sports/"
+      }
+    ],
+    "source_locator": "Major Sports",
+    "keywords": [
+      "worldcup_2002_japan_korea",
+      "JP09"
+    ],
+    "fact_key": "worldcup_2002_japan_korea",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP09-003",
+    "topic": "JP09",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Đơn vị tiền tệ xuất hiện trên tiền giấy do Bank of Japan phát hành là gì?",
+    "options": [
+      "Won",
+      "Yen",
+      "Yuan",
+      "Baht"
+    ],
+    "answer": "B",
+    "explanation": "BOJ liệt kê các mệnh giá bằng yen. Câu này không hỏi tỷ giá hiện tại.",
+    "sources": [
+      {
+        "id": "BOJ",
+        "publisher": "Bank of Japan",
+        "title": "Outline of Banknotes and Coins",
+        "url": "https://www.boj.or.jp/en/note_tfjgs/note/outline/"
+      }
+    ],
+    "source_locator": "Issuance of Banknotes",
+    "keywords": [
+      "japanese_yen",
+      "JP09"
+    ],
+    "fact_key": "japanese_yen",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP09-029",
+    "topic": "JP09",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "common",
+    "question": "Tuyên bố chung năm 2023 nhắc kỷ niệm 50 năm quan hệ ngoại giao Việt Nhật. Mốc khởi đầu tương ứng là năm nào?",
+    "options": [
+      "1993",
+      "1983",
+      "1973",
+      "1963"
+    ],
+    "answer": "C",
+    "explanation": "2023 trừ 50 là 1973, phù hợp mốc ngoại giao trong tuyên bố chung.",
+    "sources": [
+      {
+        "id": "VN",
+        "publisher": "Bộ Ngoại giao Nhật Bản",
+        "title": "Tuyên bố chung Việt Nhật năm 2023",
+        "url": "https://www.mofa.go.jp/files/100587102.pdf"
+      }
+    ],
+    "source_locator": "trang PDF 1",
+    "keywords": [
+      "diplomatic_50years_2023",
+      "JP09"
+    ],
+    "fact_key": "diplomatic_50years_2023",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP05-003",
+    "topic": "JP05",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "minhanh",
+    "question": "Năm 794, kinh đô được chuyển đến thành phố nay gọi là gì?",
+    "options": [
+      "Nara",
+      "Tokyo",
+      "Kamakura",
+      "Kyoto"
+    ],
+    "answer": "D",
+    "explanation": "794 gắn với việc chuyển kinh đô đến Kyoto.",
+    "sources": [
+      {
+        "id": "HIS",
+        "publisher": "Web Japan",
+        "title": "History",
+        "url": "https://web-japan.org/kidsweb/explore/history/"
+      }
+    ],
+    "source_locator": "mốc 794",
+    "keywords": [
+      "capital_kyoto_794",
+      "JP05"
+    ],
+    "fact_key": "capital_kyoto_794",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP05-004",
+    "topic": "JP05",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "minhanh",
+    "question": "Nhân vật hải quân Hoa Kỳ đến Uraga năm 1853 là ai?",
+    "options": [
+      "Tokugawa Ieyasu",
+      "Murasaki Shikibu",
+      "Francis Xavier",
+      "Matthew Perry"
+    ],
+    "answer": "D",
+    "explanation": "Perry đến Uraga năm 1853. Francis Xavier gắn với truyền bá Kitô giáo năm 1549.",
+    "sources": [
+      {
+        "id": "HIS",
+        "publisher": "Web Japan",
+        "title": "History",
+        "url": "https://web-japan.org/kidsweb/explore/history/"
+      }
+    ],
+    "source_locator": "mốc 1853",
+    "keywords": [
+      "perry_uraga_1853",
+      "JP05"
+    ],
+    "fact_key": "perry_uraga_1853",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP05-029",
+    "topic": "JP05",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "minhanh",
+    "question": "Cặp mốc nào đúng với hai bản Hiến pháp khác nhau?",
+    "options": [
+      "Cả hai đều được ban hành năm 1868",
+      "Hiến pháp Đế quốc ban hành 1889 và Hiến pháp hiện hành có hiệu lực 1947",
+      "Hiến pháp Đế quốc ban hành 1947 và Hiến pháp hiện hành có hiệu lực 1889",
+      "Cả hai đều có hiệu lực năm 1889"
+    ],
+    "answer": "B",
+    "explanation": "1889 và 1947 thuộc hai bối cảnh khác nhau; cần đọc rõ ban hành hay có hiệu lực.",
+    "sources": [
+      {
+        "id": "HIS",
+        "publisher": "Web Japan",
+        "title": "History",
+        "url": "https://web-japan.org/kidsweb/explore/history/"
+      },
+      {
+        "id": "GOV",
+        "publisher": "Web Japan",
+        "title": "Government",
+        "url": "https://web-japan.org/kidsweb/explore/government/"
+      }
+    ],
+    "source_locator": "mốc 1889; đoạn đầu Government",
+    "keywords": [
+      "imperial_vs_postwar_constitution",
+      "JP05"
+    ],
+    "fact_key": "imperial_vs_postwar_constitution",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP05-030",
+    "topic": "JP05",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "minhanh",
+    "question": "Một thẻ ghi Hiến pháp hiện hành được ban hành năm 1946; thẻ khác ghi có hiệu lực năm 1947. Đánh giá nào đúng?",
+    "options": [
+      "Hai thẻ nói về hai mốc khác nhau của cùng Hiến pháp",
+      "Hai thẻ bắt buộc nói về hai bản Hiến pháp khác nhau",
+      "Thẻ 1947 chắc chắn sai vì đã ban hành 1946",
+      "Thẻ 1946 chắc chắn sai vì chỉ có mốc 1947"
+    ],
+    "answer": "A",
+    "explanation": "Phân biệt công bố hoặc ban hành với bắt đầu có hiệu lực.",
+    "sources": [
+      {
+        "id": "HIS",
+        "publisher": "Web Japan",
+        "title": "History",
+        "url": "https://web-japan.org/kidsweb/explore/history/"
+      },
+      {
+        "id": "GOV",
+        "publisher": "Web Japan",
+        "title": "Government",
+        "url": "https://web-japan.org/kidsweb/explore/government/"
+      }
+    ],
+    "source_locator": "mốc 1946; đoạn đầu Government",
+    "keywords": [
+      "promulgation_vs_effect_1946_1947",
+      "JP05"
+    ],
+    "fact_key": "promulgation_vs_effect_1946_1947",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP05-031",
+    "topic": "JP05",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "minhanh",
+    "question": "Cặp nào cùng gắn với năm 1964 tại Nhật Bản?",
+    "options": [
+      "Olympic Tokyo và khai trương Tokaido Shinkansen",
+      "Olympic Sapporo và khai trương Tokaido Shinkansen",
+      "Expo Osaka và Minh Trị Duy Tân",
+      "Olympic Nagano và Nhật gia nhập Liên Hợp Quốc"
+    ],
+    "answer": "A",
+    "explanation": "Hai sự kiện trong đáp án cùng diễn ra năm 1964. Đây là câu nối giao thông với lịch sử thể thao.",
+    "sources": [
+      {
+        "id": "HIS",
+        "publisher": "Web Japan",
+        "title": "History",
+        "url": "https://web-japan.org/kidsweb/explore/history/"
+      }
+    ],
+    "source_locator": "mốc 1964",
+    "keywords": [
+      "olympics_shinkansen_1964_pair",
+      "JP05"
+    ],
+    "fact_key": "olympics_shinkansen_1964_pair",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP05-032",
+    "topic": "JP05",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "minhanh",
+    "question": "Chuỗi nào đúng thứ tự thời gian từ sớm đến muộn?",
+    "options": [
+      "Mạc phủ Edo rồi chuyển kinh đô đến Kyoto rồi Minh Trị Duy Tân",
+      "Minh Trị Duy Tân rồi Mạc phủ Edo rồi chuyển kinh đô đến Kyoto",
+      "Chuyển kinh đô đến Kyoto rồi Mạc phủ Edo rồi Minh Trị Duy Tân",
+      "Chuyển kinh đô đến Kyoto rồi Minh Trị Duy Tân rồi Mạc phủ Edo"
+    ],
+    "answer": "C",
+    "explanation": "Các mốc là 794, 1603 và 1868. Lượt này luyện thứ tự; không tính như ba dữ kiện mới độc lập.",
+    "sources": [
+      {
+        "id": "HIS",
+        "publisher": "Web Japan",
+        "title": "History",
+        "url": "https://web-japan.org/kidsweb/explore/history/"
+      }
+    ],
+    "source_locator": "mốc 794 1603 1868",
+    "keywords": [
+      "chronology_794_1603_1868",
+      "JP05"
+    ],
+    "fact_key": "chronology_794_1603_1868",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP06-003",
+    "topic": "JP06",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "minhanh",
+    "question": "Theo cách chia vùng thông dụng trong Web Japan, các tỉnh của Nhật được nhóm thành bao nhiêu vùng?",
+    "options": [
+      "8",
+      "10",
+      "6",
+      "7"
+    ],
+    "answer": "A",
+    "explanation": "Nguồn dùng tám vùng; các bản đồ du lịch có thể chia nhỏ theo mục đích khác.",
+    "sources": [
+      {
+        "id": "GEO",
+        "publisher": "Web Japan",
+        "title": "Regions of Japan",
+        "url": "https://web-japan.org/kidsweb/explore/regions/"
+      }
+    ],
+    "source_locator": "đoạn đầu",
+    "keywords": [
+      "eight_regions_scheme",
+      "JP06"
+    ],
+    "fact_key": "eight_regions_scheme",
+    "ppt_slides_related": [
+      21
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP06-023",
+    "topic": "JP06",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "minhanh",
+    "question": "Bộ thành phố nào cùng thuộc vùng Kinki theo nguồn Web Japan?",
+    "options": [
+      "Osaka Sendai Kobe",
+      "Osaka Kyoto Kobe",
+      "Osaka Kyoto Fukuoka",
+      "Tokyo Kyoto Kobe"
+    ],
+    "answer": "B",
+    "explanation": "Osaka, Kyoto và Kobe đều ở Kinki, cũng thường gọi Kansai trong giao tiếp vùng.",
+    "sources": [
+      {
+        "id": "GEO",
+        "publisher": "Web Japan",
+        "title": "Regions of Japan",
+        "url": "https://web-japan.org/kidsweb/explore/regions/"
+      }
+    ],
+    "source_locator": "đoạn liệt kê thành phố",
+    "keywords": [
+      "kinki_city_cluster",
+      "JP06"
+    ],
+    "fact_key": "kinki_city_cluster",
+    "ppt_slides_related": [
+      21
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP06-004",
+    "topic": "JP06",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "minhanh",
+    "question": "Sendai thuộc vùng nào?",
+    "options": [
+      "Kanto",
+      "Chugoku",
+      "Shikoku",
+      "Tohoku"
+    ],
+    "answer": "D",
+    "explanation": "Nguồn liệt kê Sendai thuộc Tohoku.",
+    "sources": [
+      {
+        "id": "GEO",
+        "publisher": "Web Japan",
+        "title": "Regions of Japan",
+        "url": "https://web-japan.org/kidsweb/explore/regions/"
+      }
+    ],
+    "source_locator": "đoạn liệt kê thành phố",
+    "keywords": [
+      "sendai_tohoku",
+      "JP06"
+    ],
+    "fact_key": "sendai_tohoku",
+    "ppt_slides_related": [
+      21
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP06-005",
+    "topic": "JP06",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "minhanh",
+    "question": "Fukuoka thuộc vùng nào?",
+    "options": [
+      "Tohoku",
+      "Kyushu",
+      "Hokkaido",
+      "Kanto"
+    ],
+    "answer": "B",
+    "explanation": "Fukuoka là thành phố ở Kyushu; không nhầm với Fukushima ở Tohoku.",
+    "sources": [
+      {
+        "id": "GEO",
+        "publisher": "Web Japan",
+        "title": "Regions of Japan",
+        "url": "https://web-japan.org/kidsweb/explore/regions/"
+      }
+    ],
+    "source_locator": "đoạn liệt kê thành phố",
+    "keywords": [
+      "fukuoka_kyushu",
+      "JP06"
+    ],
+    "fact_key": "fukuoka_kyushu",
+    "ppt_slides_related": [
+      21
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP01-003",
+    "topic": "JP01",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "minhanh",
+    "question": "Từ ngày 1 tháng 4 năm 2022, tuổi trưởng thành theo Bộ luật Dân sự Nhật Bản là bao nhiêu?",
+    "options": [
+      "16 tuổi",
+      "20 tuổi",
+      "18 tuổi",
+      "19 tuổi"
+    ],
+    "answer": "C",
+    "explanation": "Mốc dân sự đã giảm từ 20 xuống 18. Đây không phải tuổi áp dụng cho mọi hoạt động.",
+    "sources": [
+      {
+        "id": "ADULT",
+        "publisher": "Chính phủ Nhật Bản",
+        "title": "Tuổi trưởng thành từ năm 2022",
+        "url": "https://www.gov-online.go.jp/article/201808/entry-7947.html"
+      },
+      {
+        "id": "MOJ",
+        "publisher": "Bộ Tư pháp Nhật Bản",
+        "title": "Hỏi đáp sửa đổi tuổi trưởng thành",
+        "url": "https://www.moj.go.jp/MINJI/minji07_00238.html"
+      }
+    ],
+    "source_locator": "mục về hiệu lực sửa đổi",
+    "keywords": [
+      "civil_adulthood_18_2022",
+      "JP01"
+    ],
+    "fact_key": "civil_adulthood_18_2022",
+    "ppt_slides_related": [
+      29
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP01-032",
+    "topic": "JP01",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "minhanh",
+    "question": "Một người đủ 18 tuổi sau khi luật dân sự sửa đổi có thể kết luận gì về tuổi uống rượu tại Nhật?",
+    "options": [
+      "Tự động được uống vì đã là người trưởng thành dân sự",
+      "Được uống nếu địa phương tổ chức lễ thành nhân",
+      "Vẫn phải phân biệt với giới hạn uống rượu là 20 tuổi",
+      "Được uống nếu không phải sinh viên"
+    ],
+    "answer": "C",
+    "explanation": "Nguồn chính phủ nêu giới hạn rượu và thuốc lá vẫn là 20 tuổi.",
+    "sources": [
+      {
+        "id": "ADULT",
+        "publisher": "Chính phủ Nhật Bản",
+        "title": "Tuổi trưởng thành từ năm 2022",
+        "url": "https://www.gov-online.go.jp/article/201808/entry-7947.html"
+      },
+      {
+        "id": "MOJ",
+        "publisher": "Bộ Tư pháp Nhật Bản",
+        "title": "Hỏi đáp sửa đổi tuổi trưởng thành",
+        "url": "https://www.moj.go.jp/MINJI/minji07_00238.html"
+      }
+    ],
+    "source_locator": "mục những điều không thay đổi",
+    "keywords": [
+      "adult_vs_alcohol_age",
+      "JP01"
+    ],
+    "fact_key": "adult_vs_alcohol_age",
+    "ppt_slides_related": [
+      29
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP08-002",
+    "topic": "JP08",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "japanese",
+    "question": "Trong 「京都に行ったことがあります」, người nói đang diễn đạt điều gì?",
+    "options": [
+      "Chắc chắn sẽ đến Kyoto ngày mai",
+      "Chưa từng nghe tên Kyoto",
+      "Đã từng đến Kyoto",
+      "Đang trên đường đến Kyoto"
+    ],
+    "answer": "C",
+    "explanation": "Vたことがあります diễn đạt kinh nghiệm đã từng làm gì. Câu được biên soạn mới theo mẫu ngữ pháp.",
+    "sources": [
+      {
+        "id": "L8",
+        "publisher": "Japan Foundation",
+        "title": "Irodori Elementary 1 bài 8",
+        "url": "https://www.irodori.jpf.go.jp/assets/data/elementary01/pdf/Y_L08.pdf"
+      }
+    ],
+    "source_locator": "ngữ pháp 2 trang L8 16",
+    "keywords": [
+      "experience_takoto",
+      "JP08"
+    ],
+    "fact_key": "experience_takoto",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP08-026",
+    "topic": "JP08",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "japanese",
+    "question": "Đọc 「京都には行ったことがあります。でも、今年はまだです。」. Kết luận nào phù hợp?",
+    "options": [
+      "Đã từng đến Kyoto nhưng năm nay chưa đến",
+      "Đã đến Kyoto trong năm nay",
+      "Chỉ dự định đến Kyoto vào năm sau",
+      "Chưa từng đến Kyoto trong đời"
+    ],
+    "answer": "A",
+    "explanation": "Kinh nghiệm quá khứ không đồng nghĩa đã thực hiện trong năm nay. 今年はまだです lược bỏ hành động đã rõ trong ngữ cảnh.",
+    "sources": [
+      {
+        "id": "L8",
+        "publisher": "Japan Foundation",
+        "title": "Irodori Elementary 1 bài 8",
+        "url": "https://www.irodori.jpf.go.jp/assets/data/elementary01/pdf/Y_L08.pdf"
+      }
+    ],
+    "source_locator": "ngữ pháp về kinh nghiệm và đã chưa; đoạn tự biên soạn",
+    "keywords": [
+      "experience_vs_thisyear",
+      "JP08"
+    ],
+    "fact_key": "experience_vs_thisyear",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP08-027",
+    "topic": "JP08",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "japanese",
+    "question": "Trong 「熱があるので、今日は休みたいんですが」, quan hệ giữa hai vế là gì?",
+    "options": [
+      "Có sốt là lý do muốn xin nghỉ hôm nay",
+      "Xin nghỉ là nguyên nhân gây sốt trong câu",
+      "Người nói phủ nhận việc bị sốt",
+      "Người nói hứa sẽ nghỉ vào ngày mai"
+    ],
+    "answer": "A",
+    "explanation": "ので nêu lý do; 今日は nghỉ hôm nay. Đây là bài đọc ngôn ngữ, không phải hướng dẫn y tế.",
+    "sources": [
+      {
+        "id": "L14",
+        "publisher": "Japan Foundation",
+        "title": "Irodori Elementary 1 bài 14",
+        "url": "https://www.irodori.jpf.go.jp/assets/data/elementary01/pdf/Y_L14.pdf"
+      }
+    ],
+    "source_locator": "mục báo nghỉ và ngữ pháp nêu lý do",
+    "keywords": [
+      "node_reason_leave",
+      "JP08"
+    ],
+    "fact_key": "node_reason_leave",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP08-028",
+    "topic": "JP08",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "japanese",
+    "question": "「飲み物を買って来てもいいですか」 phù hợp nhất với mục đích nào?",
+    "options": [
+      "Hỏi người nghe có từng uống món đó không",
+      "Xin phép đi mua đồ uống rồi quay lại",
+      "Ra lệnh người nghe mua đồ uống",
+      "Thông báo đã mua đồ uống hôm qua"
+    ],
+    "answer": "B",
+    "explanation": "Vてもいいですか là xin phép; 買って来る diễn đạt đi mua rồi trở lại.",
+    "sources": [
+      {
+        "id": "L14",
+        "publisher": "Japan Foundation",
+        "title": "Irodori Elementary 1 bài 14",
+        "url": "https://www.irodori.jpf.go.jp/assets/data/elementary01/pdf/Y_L14.pdf"
+      }
+    ],
+    "source_locator": "mục 2 trang L14 7",
+    "keywords": [
+      "permission_buy_return",
+      "JP08"
+    ],
+    "fact_key": "permission_buy_return",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP07-003",
+    "topic": "JP07",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "japanese",
+    "question": "Ai là tác giả manga Kimetsu no Yaiba?",
+    "options": [
+      "Eiichiro Oda",
+      "Koyoharu Gotouge",
+      "Naoko Takeuchi",
+      "Masashi Kishimoto"
+    ],
+    "answer": "B",
+    "explanation": "Tên tác giả chính thức là 吾峠呼世晴, Gotouge Koyoharu.",
+    "sources": [
+      {
+        "id": "KIM",
+        "publisher": "Shueisha Shonen Jump",
+        "title": "Kimetsu no Yaiba",
+        "url": "https://sp.shonenjump.com/j/rensai/kimetsu/"
+      }
+    ],
+    "source_locator": "đầu trang",
+    "keywords": [
+      "kimetsu_gotouge",
+      "JP07"
+    ],
+    "fact_key": "kimetsu_gotouge",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP07-004",
+    "topic": "JP07",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "japanese",
+    "question": "Theo giới thiệu ONE PIECE của Shonen Jump, Luffy lên đường hướng tới mục tiêu nào?",
+    "options": [
+      "Trở thành Trụ cột Sát Quỷ Đoàn",
+      "Trở thành Hokage",
+      "Trở thành Vua Hải Tặc",
+      "Giành chức vô địch bóng chuyền toàn quốc"
+    ],
+    "answer": "C",
+    "explanation": "Mục tiêu được giới thiệu là 海賊王, Vua Hải Tặc. Những lựa chọn khác thuộc mô típ tác phẩm khác.",
+    "sources": [
+      {
+        "id": "ONE",
+        "publisher": "Shueisha Shonen Jump",
+        "title": "ONE PIECE",
+        "url": "https://www.shonenjump.com/j/rensai/onepiece/"
+      }
+    ],
+    "source_locator": "đoạn giới thiệu",
+    "keywords": [
+      "luffy_pirate_king",
+      "JP07"
+    ],
+    "fact_key": "luffy_pirate_king",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP07-005",
+    "topic": "JP07",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "japanese",
+    "question": "Ai đạo diễn My Neighbor Totoro năm 1988?",
+    "options": [
+      "Goro Miyazaki",
+      "Isao Takahata",
+      "Hiroyuki Morita",
+      "Hayao Miyazaki"
+    ],
+    "answer": "D",
+    "explanation": "Credit chính thức ghi Hayao Miyazaki ở vai trò nguyên tác, kịch bản và đạo diễn.",
+    "sources": [
+      {
+        "id": "GHIBLI",
+        "publisher": "Studio Ghibli",
+        "title": "Danh mục và credit",
+        "url": "https://www.ghibli.jp/works/"
+      }
+    ],
+    "source_locator": "mục My Neighbor Totoro",
+    "keywords": [
+      "totoro_director",
+      "JP07"
+    ],
+    "fact_key": "totoro_director",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP07-032",
+    "topic": "JP07",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "japanese",
+    "question": "Cặp phim và đạo diễn nào khớp với danh mục chính thức Ghibli?",
+    "options": [
+      "My Neighbor Totoro và Hiroyuki Morita",
+      "Spirited Away và Goro Miyazaki",
+      "Grave of the Fireflies và Hayao Miyazaki",
+      "Grave of the Fireflies và Isao Takahata"
+    ],
+    "answer": "D",
+    "explanation": "Danh mục có nhiều đạo diễn. Không suy đạo diễn chỉ từ tên hãng phim.",
+    "sources": [
+      {
+        "id": "GHIBLI",
+        "publisher": "Studio Ghibli",
+        "title": "Danh mục và credit",
+        "url": "https://www.ghibli.jp/works/"
+      }
+    ],
+    "source_locator": "mục Grave of the Fireflies và các phim đối chiếu",
+    "keywords": [
+      "ghibli_multiple_directors",
+      "JP07"
+    ],
+    "fact_key": "ghibli_multiple_directors",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP07-006",
+    "topic": "JP07",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "japanese",
+    "question": "Lemon của Kenshi Yonezu được trang phát hành gắn với tác phẩm nào?",
+    "options": [
+      "Phim My Neighbor Totoro",
+      "Anime Oshi no Ko",
+      "Phim truyền hình Unnatural",
+      "Anime Chainsaw Man"
+    ],
+    "answer": "C",
+    "explanation": "Nguồn phát hành nêu Lemon là ca khúc chủ đề của phim truyền hình Unnatural.",
+    "sources": [
+      {
+        "id": "LEMON",
+        "publisher": "Kenshi Yonezu official store",
+        "title": "Lemon",
+        "url": "https://shop.kenshiyonezu.jp/products/srcl-9749"
+      }
+    ],
+    "source_locator": "タイアップ",
+    "keywords": [
+      "lemon_unnatural",
+      "JP07"
+    ],
+    "fact_key": "lemon_unnatural",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP07-007",
+    "topic": "JP07",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "japanese",
+    "question": "KICK BACK của Kenshi Yonezu là opening của anime nào?",
+    "options": [
+      "Spirited Away",
+      "Chainsaw Man",
+      "Demon Slayer",
+      "Oshi no Ko"
+    ],
+    "answer": "B",
+    "explanation": "Trang chính thức KICK BACK xác nhận liên hệ Chainsaw Man.",
+    "sources": [
+      {
+        "id": "KICK",
+        "publisher": "Kenshi Yonezu official site",
+        "title": "KICK BACK",
+        "url": "https://reissuerecords.net/kickback/"
+      }
+    ],
+    "source_locator": "mục anime tie in",
+    "keywords": [
+      "kickback_chainsaw",
+      "JP07"
+    ],
+    "fact_key": "kickback_chainsaw",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP07-033",
+    "topic": "JP07",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "japanese",
+    "question": "Credit Spirited Away ghi Joe Hisaishi ở mục 音楽 và Yumi Kimura ở mục 主題歌. Cách hiểu nào đúng?",
+    "options": [
+      "Kimura đạo diễn; Hisaishi viết nguyên tác",
+      "Hai người đều được ghi là đạo diễn",
+      "Hisaishi hát mọi ca khúc; Kimura sản xuất phim",
+      "Hisaishi phụ trách nhạc phim; Kimura gắn với ca khúc chủ đề"
+    ],
+    "answer": "D",
+    "explanation": "Âm nhạc và ca khúc chủ đề là hai mục credit khác nhau. Không suy người soạn nhạc là người hát.",
+    "sources": [
+      {
+        "id": "GHIBLI",
+        "publisher": "Studio Ghibli",
+        "title": "Danh mục và credit",
+        "url": "https://www.ghibli.jp/works/"
+      }
+    ],
+    "source_locator": "mục Spirited Away",
+    "keywords": [
+      "spirited_score_vs_theme",
+      "JP07"
+    ],
+    "fact_key": "spirited_score_vs_theme",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP07-034",
+    "topic": "JP07",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "japanese",
+    "question": "Muốn ghi một ví dụ nhạc gắn với phim truyền hình người đóng, cặp nào phù hợp với nguồn đã học?",
+    "options": [
+      "Lemon và Kenshi Yonezu",
+      "Idol và YOASOBI",
+      "Ca khúc chủ đề Spirited Away và Yumi Kimura",
+      "KICK BACK và Kenshi Yonezu"
+    ],
+    "answer": "A",
+    "explanation": "Lemon gắn với Unnatural; đây là lượt phân loại loại hình tác phẩm, có chủ ý dùng lại liên hệ ở câu trước.",
+    "sources": [
+      {
+        "id": "LEMON",
+        "publisher": "Kenshi Yonezu official store",
+        "title": "Lemon",
+        "url": "https://shop.kenshiyonezu.jp/products/srcl-9749"
+      },
+      {
+        "id": "IDOL",
+        "publisher": "Ban sản xuất Oshi no Ko",
+        "title": "Opening Idol",
+        "url": "https://ichigoproduction.com/Season1/news/index00280000.html"
+      },
+      {
+        "id": "KICK",
+        "publisher": "Kenshi Yonezu official site",
+        "title": "KICK BACK",
+        "url": "https://reissuerecords.net/kickback/"
+      },
+      {
+        "id": "GHIBLI",
+        "publisher": "Studio Ghibli",
+        "title": "Danh mục và credit",
+        "url": "https://www.ghibli.jp/works/"
+      }
+    ],
+    "source_locator": "các mục tie in và credit",
+    "keywords": [
+      "music_liveaction_classification",
+      "JP07"
+    ],
+    "fact_key": "music_liveaction_classification",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP03-029",
+    "topic": "JP03",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "haidang",
+    "question": "Một nhà hàng có biển yêu cầu cởi giày tại lối vào. Bạn nên làm gì?",
+    "options": [
+      "Cởi giày ở khu được hướng dẫn và dùng dép nếu được cung cấp",
+      "Giữ giày vì đây không phải nhà riêng",
+      "Chỉ cởi nếu mọi khách khác đều đã cởi",
+      "Đi vào trước rồi tháo giày tại bàn ăn"
+    ],
+    "answer": "A",
+    "explanation": "Quy định cơ sở và biển tại chỗ là căn cứ xử lý; không áp dụng một quy tắc cho mọi tòa nhà.",
+    "sources": [
+      {
+        "id": "CUSTOM",
+        "publisher": "JNTO",
+        "title": "Japanese Customs and Etiquette",
+        "url": "https://www.japan.travel/en/responsible-travel-guide/japanese-customs-and-etiquette/"
+      }
+    ],
+    "source_locator": "Taking off shoes",
+    "keywords": [
+      "shoes_follow_local_instruction",
+      "JP03"
+    ],
+    "fact_key": "shoes_follow_local_instruction",
+    "ppt_slides_related": [
+      32
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP03-002",
+    "topic": "JP03",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "haidang",
+    "question": "Theo thông lệ JNTO giới thiệu, tiền tip trong dịch vụ tại Nhật được hiểu thế nào?",
+    "options": [
+      "Luôn bắt buộc nếu thanh toán tiền mặt",
+      "Luôn bắt buộc mười phần trăm",
+      "Chỉ bắt buộc với khách nước ngoài",
+      "Không phải thông lệ mặc định"
+    ],
+    "answer": "D",
+    "explanation": "Có thể cảm ơn lịch sự. Tránh biến thông lệ thành khẳng định mọi cơ sở đều cấm nhận tip.",
+    "sources": [
+      {
+        "id": "CUSTOM",
+        "publisher": "JNTO",
+        "title": "Japanese Customs and Etiquette",
+        "url": "https://www.japan.travel/en/responsible-travel-guide/japanese-customs-and-etiquette/"
+      }
+    ],
+    "source_locator": "Tipping",
+    "keywords": [
+      "tipping_not_customary",
+      "JP03"
+    ],
+    "fact_key": "tipping_not_customary",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP03-030",
+    "topic": "JP03",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "haidang",
+    "question": "Theo JR East, bé trai đang học tiểu học đi cùng mẹ có thể sử dụng toa dành cho phụ nữ không?",
+    "options": [
+      "Chỉ có thể đi nếu người mẹ là nhân viên tàu",
+      "Có, thuộc nhóm ngoại lệ được nêu",
+      "Không, bất kỳ nam giới nào cũng bị loại trừ",
+      "Chỉ có thể đi nếu mua vé người lớn"
+    ],
+    "answer": "B",
+    "explanation": "JR East cho phép bé trai tiểu học trở xuống, cùng một số nhóm cần hỗ trợ khác. Cần xem tuyến và giờ áp dụng.",
+    "sources": [
+      {
+        "id": "WOMAN",
+        "publisher": "JR East",
+        "title": "Toa dành cho phụ nữ",
+        "url": "https://www.jreast.co.jp/en/woman/"
+      }
+    ],
+    "source_locator": "đoạn ngoại lệ đầu trang",
+    "keywords": [
+      "women_car_boy_exception",
+      "JP03"
+    ],
+    "fact_key": "women_car_boy_exception",
+    "ppt_slides_related": [
+      86,
+      104
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP03-031",
+    "topic": "JP03",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "haidang",
+    "question": "Điện thoại reo khi bạn đang ở toa tàu đông. Cách nào phù hợp với hướng dẫn JNTO?",
+    "options": [
+      "Từ chối hoặc kết thúc cuộc gọi rồi nhắn tin nếu cần",
+      "Nghe bằng loa ngoài để khỏi nói sát máy",
+      "Đến gần cửa và gọi lớn cho dễ nghe",
+      "Tiếp tục gọi miễn là quay mặt vào cửa sổ"
+    ],
+    "answer": "A",
+    "explanation": "JNTO khuyên hạn chế nói chuyện điện thoại và giữ âm lượng nhỏ trên phương tiện công cộng.",
+    "sources": [
+      {
+        "id": "CUSTOM",
+        "publisher": "JNTO",
+        "title": "Japanese Customs and Etiquette",
+        "url": "https://www.japan.travel/en/responsible-travel-guide/japanese-customs-and-etiquette/"
+      }
+    ],
+    "source_locator": "Keep conversations quiet",
+    "keywords": [
+      "phone_call_train",
+      "JP03"
+    ],
+    "fact_key": "phone_call_train",
+    "ppt_slides_related": [
+      43,
+      86
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP04-002",
+    "topic": "JP04",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "haidang",
+    "question": "Trong 5S, cặp nào khớp với Seiri và Seiton?",
+    "options": [
+      "Seiri là sàng lọc; Seiton là sắp xếp",
+      "Seiri là vệ sinh; Seiton là duy trì kỷ luật",
+      "Seiri là chuẩn hóa; Seiton là vệ sinh",
+      "Seiri là sắp xếp; Seiton là sàng lọc"
+    ],
+    "answer": "A",
+    "explanation": "Bảng JICA đối chiếu Seiri với Sort và Seiton với Set in order.",
+    "sources": [
+      {
+        "id": "JICA_EN",
+        "publisher": "JICA",
+        "title": "5S Kaizen TQM evaluation 2013",
+        "url": "https://www.jica.go.jp/Resource/english/our_work/evaluation/tech_and_grant/program/thematic/c8h0vm000001rgwp-att/2013_01.pdf"
+      }
+    ],
+    "source_locator": "trang PDF 41",
+    "keywords": [
+      "seiri_vs_seiton",
+      "JP04"
+    ],
+    "fact_key": "seiri_vs_seiton",
+    "ppt_slides_related": [
+      67,
+      68
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP04-028",
+    "topic": "JP04",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "haidang",
+    "question": "Nhóm gắn nhãn vị trí dụng cụ để ai cũng lấy và trả đúng chỗ. Hoạt động này gần nhất với bước nào của 5S?",
+    "options": [
+      "Shitsuke",
+      "Seiri",
+      "Seiso",
+      "Seiton"
+    ],
+    "answer": "D",
+    "explanation": "Tình huống nhấn bố trí ngăn nắp và vị trí rõ ràng. Nếu trọng tâm là loại bỏ vật không cần thì mới là Seiri.",
+    "sources": [
+      {
+        "id": "JICA_EN",
+        "publisher": "JICA",
+        "title": "5S Kaizen TQM evaluation 2013",
+        "url": "https://www.jica.go.jp/Resource/english/our_work/evaluation/tech_and_grant/program/thematic/c8h0vm000001rgwp-att/2013_01.pdf"
+      }
+    ],
+    "source_locator": "bảng thuật ngữ trang PDF 41; tình huống ứng dụng",
+    "keywords": [
+      "seiton_location_labels",
+      "JP04"
+    ],
+    "fact_key": "seiton_location_labels",
+    "ppt_slides_related": [
+      67,
+      68
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP04-029",
+    "topic": "JP04",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "haidang",
+    "question": "Bạn tạm rời máy tính đang mở tài liệu công việc. Biện pháp trực tiếp hạn chế người khác sử dụng phiên làm việc là gì?",
+    "options": [
+      "Để lại thông báo nhờ người khác đừng chạm",
+      "Chỉ tắt âm thanh máy tính",
+      "Khóa màn hình theo chính sách của đơn vị",
+      "Chỉ thu nhỏ cửa sổ tài liệu"
+    ],
+    "answer": "C",
+    "explanation": "IPA khuyến nghị thiết lập chức năng khóa màn hình. Thu nhỏ cửa sổ không khóa quyền truy cập.",
+    "sources": [
+      {
+        "id": "IPA",
+        "publisher": "IPA Nhật Bản",
+        "title": "Telework security",
+        "url": "https://www.ipa.go.jp/security/anshin/measures/telework.html"
+      }
+    ],
+    "source_locator": "mục biện pháp bảo mật hằng ngày",
+    "keywords": [
+      "screen_lock_away",
+      "JP04"
+    ],
+    "fact_key": "screen_lock_away",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP04-030",
+    "topic": "JP04",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "haidang",
+    "question": "Bạn muốn chép thông tin công việc sang USB cá nhân để làm tiếp. Theo hướng dẫn IPA, bước nào cần ưu tiên?",
+    "options": [
+      "Chỉ đổi tên tệp để thông tin được coi là đã bảo mật",
+      "Kiểm tra và tuân thủ quy định của đơn vị về lưu và mang thông tin ra ngoài",
+      "Chép trước rồi báo nếu USB bị thất lạc",
+      "Cho rằng USB cá nhân luôn an toàn hơn hệ thống cơ quan"
+    ],
+    "answer": "B",
+    "explanation": "IPA nêu dùng USB phải theo quy định về thông tin cá nhân, mang dữ liệu, mã hóa và kiểm tra mã độc.",
+    "sources": [
+      {
+        "id": "IPA",
+        "publisher": "IPA Nhật Bản",
+        "title": "Telework security",
+        "url": "https://www.ipa.go.jp/security/anshin/measures/telework.html"
+      }
+    ],
+    "source_locator": "mục USB",
+    "keywords": [
+      "usb_follow_org_policy",
+      "JP04"
+    ],
+    "fact_key": "usb_follow_org_policy",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP02-003",
+    "topic": "JP02",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "haidang",
+    "question": "Ngày Văn hóa của Nhật Bản được ấn định vào ngày nào?",
+    "options": [
+      "Ngày 3 tháng 5",
+      "Ngày 3 tháng 11",
+      "Ngày 11 tháng 2",
+      "Ngày 23 tháng 11"
+    ],
+    "answer": "B",
+    "explanation": "Ngày 3 tháng 11 là Bunka no Hi. Ngày 23 tháng 11 là Kinro Kansha no Hi.",
+    "sources": [
+      {
+        "id": "HOL",
+        "publisher": "Văn phòng Nội các Nhật Bản",
+        "title": "Ngày lễ quốc gia",
+        "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+      }
+    ],
+    "source_locator": "bảng ngày lễ",
+    "keywords": [
+      "culture_day_nov3",
+      "JP02"
+    ],
+    "fact_key": "culture_day_nov3",
+    "ppt_slides_related": [
+      30
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP02-028",
+    "topic": "JP02",
+    "level": 2,
+    "type": "MCQ4",
+    "pack": "haidang",
+    "question": "Một đồng đội coi Ngày của Mẹ là ngày lễ quốc gia vì slide đánh dấu ngày nghỉ. Cách đối chiếu nào đúng?",
+    "options": [
+      "Dùng lịch của một công ty để kết luận cho toàn Nhật",
+      "Coi mọi dấu ngày nghỉ trong slide là quy định quốc gia",
+      "Coi mọi sự kiện có tặng quà đều là ngày lễ quốc gia",
+      "Tra bảng Nội các và phân biệt ngày lễ quốc gia với sự kiện hoặc lịch nghỉ cơ quan"
+    ],
+    "answer": "D",
+    "explanation": "Bảng Nội các không liệt kê Ngày của Mẹ là ngày lễ quốc gia. Slide tự tìm cần được đối chiếu.",
+    "sources": [
+      {
+        "id": "HOL",
+        "publisher": "Văn phòng Nội các Nhật Bản",
+        "title": "Ngày lễ quốc gia",
+        "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+      }
+    ],
+    "source_locator": "danh sách ngày lễ; tình huống đối chiếu slide",
+    "keywords": [
+      "mothersday_vs_national_calendar",
+      "JP02"
+    ],
+    "fact_key": "mothersday_vs_national_calendar",
+    "ppt_slides_related": [
+      28
+    ],
+    "ppt_role": "Liên hệ để đối chiếu; đáp án dựa vào nguồn bên ngoài",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP09-004",
+    "topic": "JP09",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "haidang",
+    "question": "Môn võ Nhật nào dùng kiếm tre và trang bị bảo hộ trong thi đấu được Web Japan mô tả?",
+    "options": [
+      "Judo",
+      "Sumo",
+      "Kendo",
+      "Aikido"
+    ],
+    "answer": "C",
+    "explanation": "Kendo dùng kiếm tre và đồ bảo hộ. Judo không thi đấu bằng kiếm tre.",
+    "sources": [
+      {
+        "id": "SPORT",
+        "publisher": "Web Japan",
+        "title": "Sports",
+        "url": "https://web-japan.org/kidsweb/explore/sports/"
+      }
+    ],
+    "source_locator": "Martial Arts",
+    "keywords": [
+      "kendo_bamboo_sword",
+      "JP09"
+    ],
+    "fact_key": "kendo_bamboo_sword",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  },
+  {
+    "id": "JP09-005",
+    "topic": "JP09",
+    "level": 1,
+    "type": "MCQ4",
+    "pack": "haidang",
+    "question": "Judo lần đầu xuất hiện trong chương trình Olympic ở kỳ đại hội nào?",
+    "options": [
+      "Nagano 1998",
+      "Sapporo 1972",
+      "Tokyo 1964",
+      "Seoul 1988"
+    ],
+    "answer": "C",
+    "explanation": "Judo có lần đầu tại Olympic Tokyo 1964. Câu hỏi không nói môn này xuất hiện liên tục ở mọi kỳ sau đó.",
+    "sources": [
+      {
+        "id": "SPORT",
+        "publisher": "Web Japan",
+        "title": "Sports",
+        "url": "https://web-japan.org/kidsweb/explore/sports/"
+      }
+    ],
+    "source_locator": "Martial Arts",
+    "keywords": [
+      "judo_olympics_debut_1964",
+      "JP09"
+    ],
+    "fact_key": "judo_olympics_debut_1964",
+    "ppt_slides_related": [],
+    "ppt_role": "Kiến thức mở rộng",
+    "verified_on": "2026-10-19",
+    "content_review": "đã đối chiếu nguồn được nêu và rà soát đáp án; một số câu chủ ý luyện lại dữ kiện ở mức vận dụng",
+    "difficulty_status": "đề xuất; chưa có dữ liệu làm bài thực tế"
+  }
+]

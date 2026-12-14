@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "date": "2026-10-19",
+  "authored_bank_questions": 60,
+  "remaining_bank_questions": 540,
+  "by_pack": {
+    "common": 24,
+    "minhanh": 12,
+    "japanese": 12,
+    "haidang": 12
+  },
+  "by_topic": {
+    "JP01": 5,
+    "JP02": 5,
+    "JP03": 7,
+    "JP04": 6,
+    "JP05": 8,
+    "JP06": 6,
+    "JP07": 11,
+    "JP08": 6,
+    "JP09": 6
+  },
+  "by_level": {
+    "1": 33,
+    "2": 27
+  },
+  "by_answer": {
+    "C": 15,
+    "B": 15,
+    "A": 15,
+    "D": 15
+  },
+  "diagnostic_reused_separately": 36,
+  "end_of_week_reused": 20,
+  "tf_conversions": 8,
+  "short_conversions": 8,
+  "original_diagram_exercises": 4,
+  "linked_music_tracks": 3,
+  "unique_ids": true,
+  "four_distinct_options_each": true,
+  "source_and_explanation_each": true,
+  "local_links_exist": true,
+  "unicode_replacement_characters": 0,
+  "near_text_pairs_for_manual_review": [
+    {
+      "a": "JP02-001",
+      "b": "JP02-002",
+      "similarity": 0.832
+    },
+    {
+      "a": "JP02-001",
+      "b": "JP02-003",
+      "similarity": 0.842
+    },
+    {
+      "a": "JP02-002",
+      "b": "JP02-003",
+      "similarity": 0.893
+    },
+    {
+      "a": "JP07-001",
+      "b": "JP07-003",
+      "similarity": 0.716
+    },
+    {
+      "a": "JP06-004",
+      "b": "JP06-005",
+      "similarity": 0.756
+    }
+  ],
+  "fact_overlap_review": "các nhóm học lại có chủ đích nêu ở trang đáp án; các khóa kiến thức khác nhau không tự chứng minh độc lập ngữ nghĩa",
+  "difficulty_empirically_validated": false,
+  "team_results_received": false,
+  "main_600_docx_complete": false,
+  "browser_ui_check": {
+    "status": "passed",
+    "checked_pages": [
+      {
+        "file": "01_Ca_doi.html",
+        "questions": 24,
+        "perfectScore": true,
+        "allWrong": true,
+        "retainsFirst": true,
+        "export": true,
+        "reload": true,
+        "learnerIsolation": true
+      },
+      {
+        "file": "02_Minh_Anh.html",
+        "questions": 12,
+        "perfectScore": true,
+        "allWrong": true,
+        "retainsFirst": true,
+        "export": true,
+        "reload": true,
+        "learnerIsolation": true
+      },
+      {
+        "file": "03_Tieng_Nhat_Anime_Am_nhac.html",
+        "questions": 12,
+        "perfectScore": true,
+        "allWrong": true,
+        "retainsFirst": true,
+        "export": true,
+        "reload": true,
+        "learnerIsolation": true
+      },
+      {
+        "file": "04_Hai_Dang.html",
+        "questions": 12,
+        "perfectScore": true,
+        "allWrong": true,
+        "retainsFirst": true,
+        "export": true,
+        "reload": true,
+        "learnerIsolation": true
+      },
+      {
+        "file": "05_Dau_vao_36_cau.html",
+        "questions": 36,
+        "perfectScore": true,
+        "allWrong": true,
+        "retainsFirst": true,
+        "export": true,
+        "reload": true,
+        "learnerIsolation": true
+      },
+      {
+        "file": "06_Kiem_tra_cuoi_tuan.html",
+        "questions": 20,
+        "perfectScore": true,
+        "allWrong": true,
+        "retainsFirst": true,
+        "export": true,
+        "reload": true,
+        "learnerIsolation": true
+      }
+    ],
+    "javaScriptErrors": [],
+    "mixedConfidenceCheck": true,
+    "mobileWidthsChecked": [
+      390
+    ],
+    "desktopWidthChecked": 1280,
+    "visual_review": "đã xem ảnh trang bắt đầu, chữ Nhật, câu hỏi màn hình hẹp và sơ đồ; không phát hiện lỗi hiển thị trong các vùng đã xem"
+  },
+  "manual_near_text_review": "5 cặp được máy gắn cờ là các ngày lễ khác nhau, tác giả khác tác phẩm hoặc thành phố khác vùng; không phải trùng nguyên văn",
+  "final_delivery_format": "HTML tự chấm và JSON dữ liệu; Word chính 600 câu chưa hoàn thành",
+  "remaining_by_level": {
+    "1": 207,
+    "2": 213,
+    "3": 120
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "code": "M01",
+    "title": "Idol / アイドル",
+    "artist": "YOASOBI",
+    "context": "Opening mùa đầu Oshi no Ko",
+    "source": "IDOL",
+    "url": "https://www.youtube.com/watch?v=ZRtdQ81jPUQ"
+  },
+  {
+    "code": "M02",
+    "title": "Lemon",
+    "artist": "Kenshi Yonezu / 米津玄師",
+    "context": "Ca khúc chủ đề phim truyền hình Unnatural",
+    "source": "LEMON",
+    "url": "https://www.youtube.com/watch?v=SX_ViT4Ra7k"
+  },
+  {
+    "code": "M03",
+    "title": "KICK BACK",
+    "artist": "Kenshi Yonezu / 米津玄師",
+    "context": "Opening Chainsaw Man",
+    "source": "KICK",
+    "url": "https://www.youtube.com/watch?v=dFlDRhvM4L0"
+  }
+]

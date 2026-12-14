@@ -1,0 +1,226 @@
+[
+  {
+    "id": "SCH",
+    "publisher": "Web Japan",
+    "title": "Schools",
+    "url": "https://web-japan.org/kidsweb/explore/schools/",
+    "access_and_limits": "Đã đọc phần hệ thống trường; không sử dụng tỷ lệ học tiếp có thể cũ.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "GOV",
+    "publisher": "Web Japan",
+    "title": "Government",
+    "url": "https://web-japan.org/kidsweb/explore/government/",
+    "access_and_limits": "Đã đọc cơ cấu nghị viện và nguyên tắc Hiến pháp; không dùng số ghế hoặc tên lãnh đạo.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "HOL",
+    "publisher": "Văn phòng Nội các Nhật Bản",
+    "title": "Ngày lễ quốc gia",
+    "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+    "access_and_limits": "Đã đọc bảng ngày lễ 2026 và mục đích pháp định.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "CUSTOM",
+    "publisher": "JNTO",
+    "title": "Japanese Customs and Etiquette",
+    "url": "https://www.japan.travel/en/responsible-travel-guide/japanese-customs-and-etiquette/",
+    "access_and_limits": "Đã đọc các mục khăn tay, onsen, cởi giày, tiền tip và điện thoại.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "FOOD",
+    "publisher": "JNTO",
+    "title": "Japanese Food Etiquette Guide",
+    "url": "https://www.japan.travel/en/guide/japanese-food-etiquette/",
+    "access_and_limits": "Đã đọc phần đũa và bố trí bữa ăn.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "JR",
+    "publisher": "JR East",
+    "title": "Q and A Guide",
+    "url": "https://www.jreast.co.jp/multi/ticket/pdf/etiquette_e.pdf",
+    "access_and_limits": "Đã đọc phần ghế ưu tiên, thang cuốn, hành lý và nhiếp ảnh.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "WOMAN",
+    "publisher": "JR East",
+    "title": "Toa dành cho phụ nữ",
+    "url": "https://www.jreast.co.jp/en/woman/",
+    "access_and_limits": "Đã đọc nhóm ngoại lệ; giờ và tuyến có thể thay đổi.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "JICA",
+    "publisher": "JICA",
+    "title": "5S Kaizen TQM",
+    "url": "https://www.jica.go.jp/activities/issues/health/5S-KAIZEN-TQM-02/about.html",
+    "access_and_limits": "Đã đọc định nghĩa 5S và Kaizen.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "JICA_EN",
+    "publisher": "JICA",
+    "title": "5S Kaizen TQM evaluation 2013",
+    "url": "https://www.jica.go.jp/Resource/english/our_work/evaluation/tech_and_grant/program/thematic/c8h0vm000001rgwp-att/2013_01.pdf",
+    "access_and_limits": "Đã đọc bảng thuật ngữ tại trang PDF 41; không khai báo đọc toàn bộ 122 trang.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "IPA",
+    "publisher": "IPA Nhật Bản",
+    "title": "Telework security",
+    "url": "https://www.ipa.go.jp/security/anshin/measures/telework.html",
+    "access_and_limits": "Đã đọc hướng dẫn khóa màn hình, USB và quy định đơn vị; không dùng số liệu cũ.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "HIS",
+    "publisher": "Web Japan",
+    "title": "History",
+    "url": "https://web-japan.org/kidsweb/explore/history/",
+    "access_and_limits": "Đã đọc các mốc được dùng. Không sử dụng khẳng định đóng cửa hoàn toàn hoặc năm khởi đầu Kamakura đang có cách phân kỳ khác nhau.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "GEO",
+    "publisher": "Web Japan",
+    "title": "Regions of Japan",
+    "url": "https://web-japan.org/kidsweb/explore/regions/",
+    "access_and_limits": "Đã đọc vùng và thành phố; không dùng số dân 126 triệu trên trang.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "ISLANDS",
+    "publisher": "Web Japan",
+    "title": "A Country of Islands",
+    "url": "https://web-japan.org/nipponia/nipponia37/en/feature/feature01.html",
+    "access_and_limits": "Bốn đảo chính đã đối chiếu ở giai đoạn trước; không dùng tổng số đảo cũ trên trang.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "ADULT",
+    "publisher": "Chính phủ Nhật Bản",
+    "title": "Tuổi trưởng thành từ năm 2022",
+    "url": "https://www.gov-online.go.jp/article/201808/entry-7947.html",
+    "access_and_limits": "Đã đọc thông tin được lập chỉ mục về hiệu lực 1 tháng 4 năm 2022 và giới hạn rượu thuốc lá; Bộ Tư pháp mở lại bị 403 nên bổ sung nguồn này.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "MOJ",
+    "publisher": "Bộ Tư pháp Nhật Bản",
+    "title": "Hỏi đáp sửa đổi tuổi trưởng thành",
+    "url": "https://www.moj.go.jp/MINJI/minji07_00238.html",
+    "access_and_limits": "Đã đọc ở giai đoạn trước; lần mở lại bị chặn, đối chiếu đoạn lập chỉ mục và nguồn Chính phủ.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "ONE",
+    "publisher": "Shueisha Shonen Jump",
+    "title": "ONE PIECE",
+    "url": "https://www.shonenjump.com/j/rensai/onepiece/",
+    "access_and_limits": "Đã đọc tên tác giả và giới thiệu nhân vật; không sử dụng tin phát hành tương lai.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "KIM",
+    "publisher": "Shueisha Shonen Jump",
+    "title": "Kimetsu no Yaiba",
+    "url": "https://sp.shonenjump.com/j/rensai/kimetsu/",
+    "access_and_limits": "Đã đọc tác giả và bối cảnh Taisho.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "GHIBLI",
+    "publisher": "Studio Ghibli",
+    "title": "Danh mục và credit",
+    "url": "https://www.ghibli.jp/works/",
+    "access_and_limits": "Đã đọc credit các phim được hỏi; tách đạo diễn, nhạc phim và ca khúc chủ đề.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "IDOL",
+    "publisher": "Ban sản xuất Oshi no Ko",
+    "title": "Opening Idol",
+    "url": "https://ichigoproduction.com/Season1/news/index00280000.html",
+    "access_and_limits": "Đã đọc tên bài, nghệ sĩ và vai trò opening mùa đầu.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "LEMON",
+    "publisher": "Kenshi Yonezu official store",
+    "title": "Lemon",
+    "url": "https://shop.kenshiyonezu.jp/products/srcl-9749",
+    "access_and_limits": "Đã đọc ca khúc và liên hệ phim truyền hình Unnatural.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "KICK",
+    "publisher": "Kenshi Yonezu official site",
+    "title": "KICK BACK",
+    "url": "https://reissuerecords.net/kickback/",
+    "access_and_limits": "Đã đọc liên hệ opening Chainsaw Man; có liên kết MV chính thức.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "L2",
+    "publisher": "Japan Foundation",
+    "title": "Irodori Starter bài 2",
+    "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L02.pdf",
+    "access_and_limits": "Đã đọc ở giai đoạn trước và có bản TXT cục bộ. Dùng lời hỏi lại và tên ngôn ngữ.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "L8",
+    "publisher": "Japan Foundation",
+    "title": "Irodori Elementary 1 bài 8",
+    "url": "https://www.irodori.jpf.go.jp/assets/data/elementary01/pdf/Y_L08.pdf",
+    "access_and_limits": "Đã đọc phần ngữ pháp về kinh nghiệm và đã chưa. Câu luyện là tình huống mới do huấn luyện biên soạn.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "L14",
+    "publisher": "Japan Foundation",
+    "title": "Irodori Elementary 1 bài 14",
+    "url": "https://www.irodori.jpf.go.jp/assets/data/elementary01/pdf/Y_L14.pdf",
+    "access_and_limits": "Đã đọc phần báo muộn và xin phép; câu luyện được biên soạn mới.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "JAXA",
+    "publisher": "JAXA ISAS",
+    "title": "Xác nhận mẫu Ryugu năm 2020",
+    "url": "https://www.isas.jaxa.jp/en/topics/002525.html",
+    "access_and_limits": "Đã đọc thông báo 14 tháng 12 năm 2020.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "SPORT",
+    "publisher": "Web Japan",
+    "title": "Sports",
+    "url": "https://web-japan.org/kidsweb/explore/sports/",
+    "access_and_limits": "Chỉ dùng dữ kiện lịch sử 2002, 1964 và dụng cụ kendo; trang còn một số phần cũ nên không dùng số đội, mùa giải hoặc dự báo.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "BOJ",
+    "publisher": "Bank of Japan",
+    "title": "Outline of Banknotes and Coins",
+    "url": "https://www.boj.or.jp/en/note_tfjgs/note/outline/",
+    "access_and_limits": "Đã đọc phần tiền giấy; không dùng tỷ giá hoặc giá hàng hóa.",
+    "checked_or_reused_on": "2026-10-19"
+  },
+  {
+    "id": "VN",
+    "publisher": "Bộ Ngoại giao Nhật Bản",
+    "title": "Tuyên bố chung Việt Nhật năm 2023",
+    "url": "https://www.mofa.go.jp/files/100587102.pdf",
+    "access_and_limits": "Đã đọc trang PDF 1 về mốc ngoại giao và nâng cấp quan hệ; không dùng các thứ hạng thương mại năm 2023 như số liệu hiện tại.",
+    "checked_or_reused_on": "2026-10-19"
+  }
+]
